@@ -1,5 +1,5 @@
 {
- "updated": "25 Dec 2026, 03.12 WIB",
+ "updated": "25 Dec 2026, 03.14 WIB",
  "clippers": {
   "ROBIN": {
    "niche": "Podcast",
@@ -698,12 +698,38 @@
    "ig": {
     "count": 6,
     "titles": [
-     "One prompt",
-     "Red Hair King",
-     "OneState",
-     "3 MCU",
-     "Knull's",
-     "Doctor Doom"
+     "One prompt. A whole village inside a snow globe. Built in Roblox with Revix — try it at revix.tech",
+     "Red Hair King in Anime Genesis is INSANE 🔥 Out now on Roblox and free to play!",
+     "OneState - The Social RolePlay game on Google Play and App Store",
+     "3 MCU characters with unique movie tie-ins in Marvel Contest of Champions — Baron Zemo, Captain America (Sam Wilson), and Hulk (Ragnarok). Which one is your pick?",
+     "Knull's comic book powers, brought to life in MCOC. Which special attack wins?",
+     "Doctor Doom, Spider-Man Noir, Cosmic Ghost Rider… which of these 5 playable Marvel Contest of Champions picks surprised you most? #mcoc"
+    ],
+    "reels": [
+     {
+      "judul": "One prompt. A whole village inside a snow globe. Built in Roblox with Revix — try it at revix.tech",
+      "views": 0
+     },
+     {
+      "judul": "Red Hair King in Anime Genesis is INSANE 🔥 Out now on Roblox and free to play!",
+      "views": 95
+     },
+     {
+      "judul": "OneState - The Social RolePlay game on Google Play and App Store",
+      "views": 0
+     },
+     {
+      "judul": "3 MCU characters with unique movie tie-ins in Marvel Contest of Champions — Baron Zemo, Captain America (Sam Wilson), and Hulk (Ragnarok). Which one is your pick?",
+      "views": 0
+     },
+     {
+      "judul": "Knull's comic book powers, brought to life in MCOC. Which special attack wins?",
+      "views": 0
+     },
+     {
+      "judul": "Doctor Doom, Spider-Man Noir, Cosmic Ghost Rider… which of these 5 playable Marvel Contest of Champions picks surprised you most? #mcoc",
+      "views": 0
+     }
     ]
    }
   },
