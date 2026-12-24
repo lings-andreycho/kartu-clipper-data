@@ -41,6 +41,15 @@ def main():
         for plat in ["YT", "TT"]:
             try:
                 r = fetch_public(c[plat])
+                prev = old.get("clippers", {}).get(name, {}).get("platforms", {}).get(plat)
+                if r["total_video"] and r["total_views"] == 0 and prev and prev.get("total_views"):
+                    lama = {v["judul"]: v["views"] for v in prev.get("video", [])}
+                    for v in r["video"]:
+                        if v["views"] is None:
+                            v["views"] = lama.get(v["judul"])
+                    r["total_views"] = sum(v["views"] or 0 for v in r["video"])
+                    if r["total_views"] == 0:
+                        r = prev
                 entry["platforms"][plat] = r
                 print(name, plat, r["total_video"], r["total_views"], flush=True)
             except Exception as e:
