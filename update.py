@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Server update Kartu Clipper: tarik YT+TT publik 5 clipper -> data.json.
 Jalan di GitHub Actions tiap jam, tanpa agent. IG dipertahankan dari data lama."""
-import json, datetime, re, html as htmlmod, urllib.request
+import json, datetime, re, html as htmlmod, subprocess
 from pathlib import Path
 from update_views import fetch_public
 
@@ -31,14 +31,23 @@ IG_RENTRY = {"ROBIN": "https://rentry.co/p27czcob",
              "PERONA": "https://rentry.co/vctbamrc"}
 
 def fetch_ig_rentry(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    page = urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "ignore")
+    page = subprocess.run(["curl", "-sk", "--retry", "3", url],
+                          capture_output=True, text=True, timeout=60).stdout
+    if not page:
+        raise ValueError("rentry tidak kebaca")
     page = re.sub(r'<a [^>]*>(.*?)</a>', r'\1', page, flags=re.S)
     page = htmlmod.unescape(page)
-    m = re.search(r'\{"nama".*?\]\}', page, re.S)
-    if not m:
+    data = None
+    dec = json.JSONDecoder(strict=False)
+    for m in re.finditer(r'\{"nama"', page):
+        try:
+            cand, _ = dec.raw_decode(page[m.start():])
+        except Exception:
+            continue
+        if data is None or len(cand.get("reels", [])) > len(data.get("reels", [])):
+            data = cand
+    if data is None:
         raise ValueError("JSON IG tidak ketemu di rentry")
-    data = json.loads(m.group(0))
     reels = [{"judul": r.get("judul", ""), "views": int(r.get("views") or 0)}
              for r in data.get("reels", [])]
     return {"count": len(reels), "titles": [r["judul"] for r in reels], "reels": reels}
