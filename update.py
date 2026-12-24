@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Server update Kartu Clipper: tarik YT+TT publik 5 clipper -> data.json.
 Jalan di GitHub Actions tiap jam, tanpa agent. IG dipertahankan dari data lama."""
-import json, datetime, re, urllib.request
+import json, datetime, re, html as htmlmod, urllib.request
 from pathlib import Path
 from update_views import fetch_public
 
@@ -32,8 +32,10 @@ IG_RENTRY = {"ROBIN": "https://rentry.co/p27czcob",
 
 def fetch_ig_rentry(url):
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    html = urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "ignore")
-    m = re.search(r'\{"nama".*?\]\}', html, re.S)
+    page = urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "ignore")
+    page = re.sub(r'<a [^>]*>(.*?)</a>', r'\1', page, flags=re.S)
+    page = htmlmod.unescape(page)
+    m = re.search(r'\{"nama".*?\]\}', page, re.S)
     if not m:
         raise ValueError("JSON IG tidak ketemu di rentry")
     data = json.loads(m.group(0))
