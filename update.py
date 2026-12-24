@@ -26,7 +26,8 @@ CLIPPERS = {
 }
 
 IG_RENTRY = {"ROBIN": "https://rentry.co/p27czcob",
-             "PUDDING": "https://rentry.co/gbgz7mpi"}
+             "PUDDING": "https://rentry.co/gbgz7mpi",
+             "VIOLA": "https://rentry.co/qh64mb4t"}
 
 def fetch_ig_rentry(url):
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
