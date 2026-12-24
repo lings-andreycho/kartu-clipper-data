@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Server update Kartu Clipper: tarik YT+TT publik 5 clipper -> data.json.
 Jalan di GitHub Actions tiap jam, tanpa agent. IG dipertahankan dari data lama."""
-import json, datetime
+import json, datetime, re, urllib.request
 from pathlib import Path
 from update_views import fetch_public
 
@@ -25,6 +25,19 @@ CLIPPERS = {
                 "YT": "https://www.youtube.com/@SakhaKopi-p6r3e/shorts"},
 }
 
+IG_RENTRY = {"ROBIN": "https://rentry.co/p27czcob"}
+
+def fetch_ig_rentry(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    html = urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "ignore")
+    m = re.search(r'\{"nama".*?\]\}', html, re.S)
+    if not m:
+        raise ValueError("JSON IG tidak ketemu di rentry")
+    data = json.loads(m.group(0))
+    reels = [{"judul": r.get("judul", ""), "views": int(r.get("views") or 0)}
+             for r in data.get("reels", [])]
+    return {"count": len(reels), "titles": [r["judul"] for r in reels], "reels": reels}
+
 def main():
     old = {}
     p = HERE / "data.json"
@@ -38,6 +51,13 @@ def main():
                  "links": {k: v for k, v in c.items() if k != "niche"},
                  "platforms": {},
                  "ig": old.get("clippers", {}).get(name, {}).get("ig", {"count": 0, "titles": []})}
+        if name in IG_RENTRY:
+            try:
+                entry["ig"] = fetch_ig_rentry(IG_RENTRY[name])
+                print(name, "IG", entry["ig"]["count"],
+                      sum(r["views"] for r in entry["ig"]["reels"]), flush=True)
+            except Exception as e:
+                print(name, "IG GAGAL, data lama dipertahankan", e, flush=True)
         for plat in ["YT", "TT"]:
             try:
                 r = fetch_public(c[plat])
