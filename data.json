@@ -1,0 +1,641 @@
+{
+ "updated": "25 Des 2026, 02.19 WIB",
+ "clippers": {
+  "ROBIN": {
+   "niche": "Podcast",
+   "links": {
+    "TT": "https://www.tiktok.com/@theprime.pod",
+    "IG": "https://www.instagram.com/theprime.pod",
+    "YT": "https://www.youtube.com/@theprime_pod/shorts"
+   },
+   "platforms": {
+    "YT": {
+     "total_video": 21,
+     "total_views": 1272,
+     "video": [
+      {
+       "judul": "Growing Up Too Fast: He Was 11 When He Became Dad, Big Brother and Therapist",
+       "views": 525
+      },
+      {
+       "judul": "You're a Bare Minimum Queen",
+       "views": 322
+      },
+      {
+       "judul": "Loneliness Was Engineered, Not an Accident",
+       "views": 161
+      },
+      {
+       "judul": "A Church Made $1M a Year on Its Parking Lot — Mark Deymaz on Other People's Business @masterclass",
+       "views": 152
+      },
+      {
+       "judul": "They're Crushing It on the Waves",
+       "views": 46
+      },
+      {
+       "judul": "The MIT Goals Study Is Fake?",
+       "views": 11
+      },
+      {
+       "judul": "Shawn Johnson East: \"That's Why I Quit\"",
+       "views": 7
+      },
+      {
+       "judul": "\"Do You Want to Get Married?\" \"NO.\" — Breeze Barker",
+       "views": 7
+      },
+      {
+       "judul": "No Meetings on Fridays for 8 Years | Miki Agrawal",
+       "views": 7
+      },
+      {
+       "judul": "105 IQ Kid, 300 IQ Problem — Mo Gawdat on AI",
+       "views": 6
+      },
+      {
+       "judul": "7 Companies Are 43% of the S&P 500 — Mo Gawdat on the AI Bubble",
+       "views": 5
+      },
+      {
+       "judul": "Only 10% of Reality Is Physical | Gurudev Sri Sri Ravi Shankar",
+       "views": 5
+      },
+      {
+       "judul": "A 13-Year-Old Found a $14M Buyer on YouTube",
+       "views": 5
+      },
+      {
+       "judul": "The $5 Trillion AI Math That Doesn't Add Up",
+       "views": 4
+      },
+      {
+       "judul": "Nick Cannon on a $1M-a-Month Overhead",
+       "views": 2
+      },
+      {
+       "judul": "I Was Brainwashed About the West — Mo Gawdat",
+       "views": 2
+      },
+      {
+       "judul": "Own 100%? You're the Richest Person in America",
+       "views": 2
+      },
+      {
+       "judul": "He Paid Back a 500K Loan and Took Zero Salary",
+       "views": 1
+      },
+      {
+       "judul": "He Slept Inside a Water Slide?!",
+       "views": 1
+      },
+      {
+       "judul": "Mo Gawdat: \"Proud to Speak My Language\"",
+       "views": 1
+      },
+      {
+       "judul": "Benzino: Eminem Isn't With the Culture | The Laboratory with Plaz",
+       "views": 0
+      }
+     ]
+    },
+    "TT": {
+     "total_video": 16,
+     "total_views": 4062,
+     "video": [
+      {
+       "judul": "Loneliness is not a coincidence. Mo Gawdat says it was systemically c...",
+       "views": 498
+      },
+      {
+       "judul": "Benzino says Eminem isn't with the culture because he does no intervi...",
+       "views": 485
+      },
+      {
+       "judul": "No meetings on Fridays for almost 8 years. Miki Agrawal on The Mindfu...",
+       "views": 442
+      },
+      {
+       "judul": "\"Do you want to get married?\" \"NO.\" He says most marriages end in div...",
+       "views": 359
+      },
+      {
+       "judul": "A 13-year-old found a $14M buyer on YouTube 😳 Her mom's own agent nev...",
+       "views": 263
+      },
+      {
+       "judul": "A church making $1 million a year — from its parking lot. Mark Deymaz...",
+       "views": 262
+      },
+      {
+       "judul": "Willie (co-founder of Press On Ventures) says it straight: if you own...",
+       "views": 258
+      },
+      {
+       "judul": "Only 10% of reality is physical. Gurudev Sri Sri Ravi Shankar on cons...",
+       "views": 236
+      },
+      {
+       "judul": "\"I was brainwashed to believe that the West is superior.\" Mo Gawdat: ...",
+       "views": 223
+      },
+      {
+       "judul": "\"Most people don't realize this\" — Mo Gawdat says the top 7 companies...",
+       "views": 218
+      },
+      {
+       "judul": "He was 11 when he had to become dad, big brother AND therapist — whil...",
+       "views": 178
+      },
+      {
+       "judul": "She brought a bottle of wine to the party… then tried to take it home...",
+       "views": 151
+      },
+      {
+       "judul": "\"Do you really need certification if you're smarter than everyone els...",
+       "views": 140
+      },
+      {
+       "judul": "Most people blame the waves. The pros just have a better surfboard. T...",
+       "views": 122
+      },
+      {
+       "judul": "Trevor G. Blake says the famous MIT goal-setting study never existed....",
+       "views": 117
+      },
+      {
+       "judul": "The math doesn't add up. Pay every US adult $16,000 a year and the bi...",
+       "views": 110
+      }
+     ]
+    }
+   },
+   "ig": {
+    "count": 12,
+    "titles": [
+     "Nick Cannon on a $1M-a-month overhead",
+     "Kevin Jonas walked into Hey Girls",
+     "He paid back a 500,000 loan",
+     "Most people quit. That's why I quit",
+     "He actually slept inside a water slide",
+     "Her husband wakes her up in the middle of the night",
+     "I want to be proud to speak my language",
+     "Not close with your sister as adults?",
+     "I was brainwashed to believe the West is superior",
+     "Trevor G. Blake: MIT goal-setting study",
+     "Do you want to get married? NO",
+     "Do you really need certification"
+    ]
+   }
+  },
+  "UTA": {
+   "niche": "Musik",
+   "links": {
+    "TT": "https://www.tiktok.com/@lings.soniq",
+    "IG": "https://www.instagram.com/lings.soniq",
+    "YT": "https://www.youtube.com/@lings_soniq/shorts",
+    "FB": "https://www.facebook.com/sakhakopi0/"
+   },
+   "platforms": {
+    "YT": {
+     "total_video": 35,
+     "total_views": 1454,
+     "video": [
+      {
+       "judul": "Dillon Carmichael — Runnin' From Me",
+       "views": 462
+      },
+      {
+       "judul": "HUGEL, SEGA ofc - Let Me Drive",
+       "views": 239
+      },
+      {
+       "judul": "Dark Sun & Pawns or Kings - TASTELESS | GTA VI",
+       "views": 117
+      },
+      {
+       "judul": "Metallica — Seek & Destroy | GTA 6",
+       "views": 117
+      },
+      {
+       "judul": "Shawang by Jamie Jones x Emmanuel Jal",
+       "views": 93
+      },
+      {
+       "judul": "Loud Luxury & Brando — HEARTS DON'T LIE.",
+       "views": 58
+      },
+      {
+       "judul": "SENTURY ft. Jagged Edge - Enough",
+       "views": 44
+      },
+      {
+       "judul": "The Weeknd - Hong Kong Performance",
+       "views": 39
+      },
+      {
+       "judul": "XG - DEPENDS | Choreography Edit",
+       "views": 39
+      },
+      {
+       "judul": "Kylie Minogue — Confide in Me | The Body Edits",
+       "views": 35
+      },
+      {
+       "judul": "BERMUDACAL - IF I COULD FLY | GTA VI",
+       "views": 32
+      },
+      {
+       "judul": "Sold out NYC — Internet Girl live",
+       "views": 26
+      },
+      {
+       "judul": "ZHU & KamJam — Party Goin'",
+       "views": 24
+      },
+      {
+       "judul": "Nothing Comes Easy — Joel Houston & AMXNRADIO",
+       "views": 22
+      },
+      {
+       "judul": "If I Need To Beg - BERA",
+       "views": 13
+      },
+      {
+       "judul": "The Hunting Wives — King of Possibilities (Goldie Boutilier)",
+       "views": 12
+      },
+      {
+       "judul": "Set me free - Nova Wolf",
+       "views": 11
+      },
+      {
+       "judul": "COLORBLIND — Needle Eye | Audiotree Live",
+       "views": 9
+      },
+      {
+       "judul": "Shawang by Jamie Jones x Emmanuel Jal - Rio heard the chant first #Shorts",
+       "views": 8
+      },
+      {
+       "judul": "Coolest white boy in New York City — Andre Lawrence freestyle",
+       "views": 8
+      },
+      {
+       "judul": "Cody Jinks — Quotes",
+       "views": 7
+      },
+      {
+       "judul": "WAIT... SANTA IS A BANANA? 🍌🎅 Banana Santana — Santa Santana (Leave One Light On) #Shorts",
+       "views": 6
+      },
+      {
+       "judul": "dash emzed - five years on",
+       "views": 6
+      },
+      {
+       "judul": "These 2 voices together",
+       "views": 5
+      },
+      {
+       "judul": "Creeds — Oh my Dayz",
+       "views": 5
+      },
+      {
+       "judul": "Roheezy - spilled | GTA VI",
+       "views": 4
+      },
+      {
+       "judul": "Beeson — Worse Not Better",
+       "views": 4
+      },
+      {
+       "judul": "Charlie Crown — I Don't Hate You",
+       "views": 3
+      },
+      {
+       "judul": "Abbie Gamboa — Love Is | Love Actually",
+       "views": 3
+      },
+      {
+       "judul": "dash emzed - another hit",
+       "views": 2
+      },
+      {
+       "judul": "STUNNAH BEATZ - 1 AM | GTA VI",
+       "views": 1
+      },
+      {
+       "judul": "Mahaji, Xaiah & Ominousyl - Things I Could've Said | GTA VI",
+       "views": 0
+      },
+      {
+       "judul": "Countdown to Midnight — I Can't Believe This Happened at a Concert",
+       "views": 0
+      },
+      {
+       "judul": "Ella Langley: Kameron Marlowe has one of the best voices in country music",
+       "views": 0
+      },
+      {
+       "judul": "POV: you just discovered Allen Stone",
+       "views": 0
+      }
+     ]
+    },
+    "TT": {
+     "total_video": 34,
+     "total_views": 2124,
+     "video": [
+      {
+       "judul": "they don't make shows like this anymore. Beeson — Worse Not Better.  ...",
+       "views": 485
+      },
+      {
+       "judul": "Hallelujah, I've been redeemed 🙌 Roosevelt Stewart - Redeemed is on r...",
+       "views": 399
+      },
+      {
+       "judul": "i don't hate you. that's the problem. @Charlie Crown ,  #idonthateyou...",
+       "views": 185
+      },
+      {
+       "judul": "HEARTS DON'T LIE. by Loud Luxury & Brando @loudluxury my heart knew b...",
+       "views": 168
+      },
+      {
+       "judul": "in this town, everyone has something to hide. The Hunting Wives, song...",
+       "views": 138
+      },
+      {
+       "judul": "he painted every lyric of this song by hand. Joel Houston & AMXNRADIO...",
+       "views": 109
+      },
+      {
+       "judul": "I CAN'T BELIEVE THIS HAPPENED AT A CONCERT... the confetti, the crowd...",
+       "views": 98
+      },
+      {
+       "judul": "told myself I'd leave by midnight. ZHU & KamJam — Party Goin' #zhu #P...",
+       "views": 98
+      },
+      {
+       "judul": "Creeds — Oh my Dayz @hummclipping  #Creeds #OhMyDayz #MusicTok #SongR...",
+       "views": 91
+      },
+      {
+       "judul": "My Only Vice OUT NOW #GTAVI #GTA6 #TheWeeknd #MyOnlyVice #OutNow",
+       "views": 87
+      },
+      {
+       "judul": "WAIT... SANTA IS A BANANA? 🍌🎅 Banana Santana — Santa Santana (Leave O...",
+       "views": 79
+      },
+      {
+       "judul": "Shawang by Jamie Jones x Emmanuel Jal - Rio heard the chant first @ja...",
+       "views": 79
+      },
+      {
+       "judul": "These 2 voices together. #kameronmarlowe #country #ellalangley",
+       "views": 73
+      },
+      {
+       "judul": "Love is... learning a whole new language just to ask her to marry you...",
+       "views": 9
+      },
+      {
+       "judul": "This chorus stays in my head — If I Need To Beg by BERA 🎧 #BERA #IfIN...",
+       "views": 9
+      },
+      {
+       "judul": "HUGEL, SEGA ofc - Let Me Drive wish you were here #hugel #letmedrive ...",
+       "views": 4
+      },
+      {
+       "judul": "The Weeknd - Hong Kong Performance #TheWeeknd #fayewong",
+       "views": 4
+      },
+      {
+       "judul": "Standing on the outside, doing country his own way. #codyjinks #quotes",
+       "views": 3
+      },
+      {
+       "judul": "every mile away from her. / Dillon Carmichael — Runnin' From Me / #Di...",
+       "views": 2
+      },
+      {
+       "judul": "Vice City never looked this good. Lucia and Jason, back where it all ...",
+       "views": 1
+      },
+      {
+       "judul": "some looks say everything. anya and elise, slow burn. Kylie Minogue —...",
+       "views": 1
+      },
+      {
+       "judul": "Sold out NYC — Internet Girl live, the room was packed and the energy...",
+       "views": 1
+      },
+      {
+       "judul": "This chorus hits different live 🔥 COLORBLIND — Needle Eye (Audiotree ...",
+       "views": 1
+      },
+      {
+       "judul": "the choreography in this one is unreal #XG #Depends #Tour #k-pop",
+       "views": 0
+      },
+      {
+       "judul": "Who knew Ad-Rock's son could rap? Coolest white boy in New York City ...",
+       "views": 0
+      },
+      {
+       "judul": "Set me free 🖤 Nova Wolf — this one hits different. @novawolfunsupervised",
+       "views": 0
+      },
+      {
+       "judul": "Home Alone every year, no exceptions 🎄",
+       "views": 0
+      },
+      {
+       "judul": "Ella Langley said it herself — Kameron Marlowe has one of the best vo...",
+       "views": 0
+      },
+      {
+       "judul": "POV: you just discovered Allen Stone — wait for it 🎶 #Allenstone",
+       "views": 0
+      },
+      {
+       "judul": "Mumford & Sons and Chris Stapleton live on the CMA stage — this cross...",
+       "views": 0
+      },
+      {
+       "judul": "The beat hits and we don't want to stop 💃 🎵 Wanna Dance All Night whi...",
+       "views": 0
+      },
+      {
+       "judul": "Jason and Lucia are a different kind of couple Song: Tokyo Girl by @p...",
+       "views": 0
+      },
+      {
+       "judul": "Lola Lee by Rare Americans 🎵 Harley Quinn edit. #rareamericans  #lola...",
+       "views": 0
+      },
+      {
+       "judul": "Shawang by Jamie Jones x Emmanuel Jal Ibiza knows the vibe..🔥 📍 Ibiza...",
+       "views": 0
+      }
+     ]
+    }
+   },
+   "ig": {
+    "count": 12,
+    "titles": [
+     "Gimme That Shit Hard",
+     "dash emzed - another hit",
+     "What city",
+     "1 AM",
+     "dash emzed - five years on",
+     "Enough - SENTURY",
+     "If I could fly",
+     "GTA VI is coming",
+     "they don't make shows",
+     "i don't hate you",
+     "he painted",
+     "told myself"
+    ]
+   }
+  },
+  "PERONA": {
+   "niche": "Gaming",
+   "links": {
+    "TT": "https://www.tiktok.com/@perona_gaming",
+    "IG": "https://www.instagram.com/perona.gaming/",
+    "YT": "https://www.youtube.com/@Perona_Gaming/shorts"
+   },
+   "platforms": {
+    "YT": {
+     "total_video": 7,
+     "total_views": 515,
+     "video": [
+      {
+       "judul": "5 Playable MCOC Characters You Probably Missed #Shorts",
+       "views": 487
+      },
+      {
+       "judul": "Red Hair King in Anime Genesis is INSANE 🔥 Out now on Roblox and free to play! Play here:",
+       "views": 14
+      },
+      {
+       "judul": "OneState - The Social RolePlay game on Google Play and App Store",
+       "views": 9
+      },
+      {
+       "judul": "HR is the final boss and the whole office knows it 😭🔥 #indiegame #coop #indiegames #office #gametok",
+       "views": 2
+      },
+      {
+       "judul": "Your game has 0 players? Get real feedback + analytics BLOXG 👉 bloxg.com/clip #roblox #bloxg",
+       "views": 1
+      },
+      {
+       "judul": "3 MCU characters with unique movie tie-ins in Marvel Contest of Champions — Baron Zemo, Captain",
+       "views": 1
+      },
+      {
+       "judul": "Knull's comic book powers, brought to life in MCOC. Which special attack wins?",
+       "views": 1
+      }
+     ]
+    },
+    "TT": {
+     "total_video": 8,
+     "total_views": 2760,
+     "video": [
+      {
+       "judul": "3 MCU characters with unique movie tie-ins in Marvel Contest of Champ...",
+       "views": 578
+      },
+      {
+       "judul": "Doctor Doom, Spider-Man Noir, Cosmic Ghost Rider… which of these 5 pl...",
+       "views": 550
+      },
+      {
+       "judul": "HR is the final boss and the whole office knows it 😭🔥 #indiegame #coo...",
+       "views": 392
+      },
+      {
+       "judul": "Knull's comic book powers, brought to life in MCOC. Which special att...",
+       "views": 370
+      },
+      {
+       "judul": "Your game has 0 players? Get real player feedback + analytics with BL...",
+       "views": 342
+      },
+      {
+       "judul": "Nobody warned me about this job 😭🔥 #indiegame #coop #indiegames #offi...",
+       "views": 289
+      },
+      {
+       "judul": "@callofduty DMZ is back in Modern Warfare 4. Drop into Hajin, loot up...",
+       "views": 178
+      },
+      {
+       "judul": "Red Hair King in Anime Genesis is INSANE 🔥 Out now on Roblox and free...",
+       "views": 61
+      }
+     ]
+    }
+   },
+   "ig": {
+    "count": 6,
+    "titles": [
+     "One prompt",
+     "Red Hair King",
+     "OneState",
+     "3 MCU",
+     "Knull's",
+     "Doctor Doom"
+    ]
+   }
+  },
+  "VIOLA": {
+   "niche": "Finansial/Trading",
+   "links": {
+    "TT": "https://www.tiktok.com/@viola_finance_clip",
+    "IG": "https://www.instagram.com/viola_finance_clip/",
+    "YT": "https://www.youtube.com/@viola_finance_clip/shorts"
+   },
+   "platforms": {
+    "YT": {
+     "error": "ERROR: [youtube:tab] @viola_finance_clip: This channel does not have a shorts tab"
+    },
+    "TT": {
+     "error": "ERROR: [tiktok:user] viola_finance_clip: This account does not have any videos posted"
+    }
+   },
+   "ig": {
+    "count": 0,
+    "titles": []
+   }
+  },
+  "PUDDING": {
+   "niche": "Business/Lifestyle",
+   "links": {
+    "TT": "https://www.tiktok.com/@growwithcharlotte_",
+    "IG": "https://www.instagram.com/growwithcharlotte_/",
+    "YT": "https://www.youtube.com/@SakhaKopi-p6r3e/shorts"
+   },
+   "platforms": {
+    "YT": {
+     "error": "ERROR: [youtube:tab] @SakhaKopi-p6r3e: This channel does not have a shorts tab"
+    },
+    "TT": {
+     "error": "ERROR: [tiktok:user] growwithcharlotte_: This account does not have any videos posted"
+    }
+   },
+   "ig": {
+    "count": 0,
+    "titles": []
+   }
+  }
+ }
+}
