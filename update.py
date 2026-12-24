@@ -28,7 +28,8 @@ CLIPPERS = {
 IG_RENTRY = {"ROBIN": "https://rentry.co/p27czcob",
              "PUDDING": "https://rentry.co/gbgz7mpi",
              "VIOLA": "https://rentry.co/qh64mb4t",
-             "PERONA": "https://rentry.co/vctbamrc"}
+             "PERONA": "https://rentry.co/vctbamrc",
+             "UTA": "https://rentry.co/dw2sw42r"}
 
 def fetch_ig_rentry(url):
     page = subprocess.run(["curl", "-sk", "--retry", "3", url],
