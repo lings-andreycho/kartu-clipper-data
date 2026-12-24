@@ -1,5 +1,5 @@
 {
- "updated": "25 Dec 2026, 02.44 WIB",
+ "updated": "25 Dec 2026, 03.02 WIB",
  "clippers": {
   "ROBIN": {
    "niche": "Podcast",
@@ -171,20 +171,130 @@
     }
    },
    "ig": {
-    "count": 12,
+    "count": 24,
     "titles": [
-     "Nick Cannon on a $1M-a-month overhead",
-     "Kevin Jonas walked into Hey Girls",
-     "He paid back a 500,000 loan",
-     "Most people quit. That's why I quit",
-     "He actually slept inside a water slide",
-     "Her husband wakes her up in the middle of the night",
-     "I want to be proud to speak my language",
-     "Not close with your sister as adults?",
-     "I was brainwashed to believe the West is superior",
-     "Trevor G. Blake: MIT goal-setting study",
-     "Do you want to get married? NO",
-     "Do you really need certification"
+     "Mo Gawdat — UBI $16,000",
+     "Nico Grigg — tidur di dalam water slide",
+     "Lick The Rapper — Do you want to get married? NO",
+     "Mo Gawdat — sertifikasi vs kecerdasan",
+     "Mo Gawdat — kesepian dibuat sistem",
+     "Alvaro Gellings — bayar utang 500K, gaji nol",
+     "Q — surfboard crypto trading",
+     "Science of Making It — studi MIT goal-setting tidak ada",
+     "Mo Gawdat — brainwashed West superior",
+     "WorldsFirst — botol wine dibawa pulang",
+     "Aspire — Nick Cannon overhead $1M/bulan",
+     "Hey Girls — Kevin Jonas air out grievances",
+     "Other Side of Hard — Shawn Johnson East quit",
+     "Hey Girls — bangun tengah malam buat segue",
+     "Mo Gawdat — proud to speak my language",
+     "Hey Girls — dekat lagi sama saudara perempuan",
+     "Mo Gawdat — AI bubble ekonomi AS",
+     "Mindful — no meetings on Fridays",
+     "First Press — own 100% small business",
+     "Gurudev — 10% realitas fisik",
+     "Inside Deal — anak 13 tahun pembeli $14M",
+     "Laboratory — Benzino soal Eminem",
+     "Jamieson — umur 11 jadi ayah",
+     "MasterClass — gereja $1M dari parkiran"
+    ],
+    "reels": [
+     {
+      "judul": "Mo Gawdat — UBI $16,000",
+      "views": 160
+     },
+     {
+      "judul": "Nico Grigg — tidur di dalam water slide",
+      "views": 135
+     },
+     {
+      "judul": "Lick The Rapper — Do you want to get married? NO",
+      "views": 127
+     },
+     {
+      "judul": "Mo Gawdat — sertifikasi vs kecerdasan",
+      "views": 118
+     },
+     {
+      "judul": "Mo Gawdat — kesepian dibuat sistem",
+      "views": 113
+     },
+     {
+      "judul": "Alvaro Gellings — bayar utang 500K, gaji nol",
+      "views": 37
+     },
+     {
+      "judul": "Q — surfboard crypto trading",
+      "views": 27
+     },
+     {
+      "judul": "Science of Making It — studi MIT goal-setting tidak ada",
+      "views": 22
+     },
+     {
+      "judul": "Mo Gawdat — brainwashed West superior",
+      "views": 1
+     },
+     {
+      "judul": "WorldsFirst — botol wine dibawa pulang",
+      "views": 1
+     },
+     {
+      "judul": "Aspire — Nick Cannon overhead $1M/bulan",
+      "views": 0
+     },
+     {
+      "judul": "Hey Girls — Kevin Jonas air out grievances",
+      "views": 0
+     },
+     {
+      "judul": "Other Side of Hard — Shawn Johnson East quit",
+      "views": 0
+     },
+     {
+      "judul": "Hey Girls — bangun tengah malam buat segue",
+      "views": 0
+     },
+     {
+      "judul": "Mo Gawdat — proud to speak my language",
+      "views": 0
+     },
+     {
+      "judul": "Hey Girls — dekat lagi sama saudara perempuan",
+      "views": 0
+     },
+     {
+      "judul": "Mo Gawdat — AI bubble ekonomi AS",
+      "views": 0
+     },
+     {
+      "judul": "Mindful — no meetings on Fridays",
+      "views": 0
+     },
+     {
+      "judul": "First Press — own 100% small business",
+      "views": 0
+     },
+     {
+      "judul": "Gurudev — 10% realitas fisik",
+      "views": 0
+     },
+     {
+      "judul": "Inside Deal — anak 13 tahun pembeli $14M",
+      "views": 0
+     },
+     {
+      "judul": "Laboratory — Benzino soal Eminem",
+      "views": 0
+     },
+     {
+      "judul": "Jamieson — umur 11 jadi ayah",
+      "views": 0
+     },
+     {
+      "judul": "MasterClass — gereja $1M dari parkiran",
+      "views": 0
+     }
     ]
    }
   },
