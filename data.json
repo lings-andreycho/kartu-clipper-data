@@ -1,5 +1,5 @@
 {
- "updated": "25 Dec 2026, 21.44 WIB",
+ "updated": "25 Dec 2026, 22.39 WIB",
  "clippers": {
   "ROBIN": {
    "niche": "Podcast",
@@ -845,7 +845,7 @@
     },
     "TT": {
      "total_video": 9,
-     "total_views": 2823,
+     "total_views": 2824,
      "video": [
       {
        "judul": "3 MCU characters with unique movie tie-ins in Marvel Contest of Champ...",
@@ -877,7 +877,7 @@
       },
       {
        "judul": "One prompt. A whole village inside a snow globe. Built in Roblox with...",
-       "views": 63
+       "views": 64
       },
       {
        "judul": "Red Hair King in Anime Genesis is INSANE 🔥 Out now on Roblox and free...",
@@ -939,7 +939,7 @@
      "video": []
     },
     "TT": {
-     "error": "ERROR: [tiktok:user] viola_finance_clip: Unable to extract secondary user ID. If you are able to get the channel_id from a video posted by this user, try using \"tiktokuser:channel_id\" as the input URL",
+     "error": "ERROR: [tiktok:user] viola_finance_clip: This account does not have any videos posted",
      "total_video": 0,
      "total_views": 0,
      "video": []
