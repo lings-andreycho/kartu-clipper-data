@@ -1,5 +1,5 @@
 {
- "updated": "25 Dec 2026, 06.37 WIB",
+ "updated": "25 Dec 2026, 07.55 WIB",
  "clippers": {
   "ROBIN": {
    "niche": "Podcast",
@@ -10,9 +10,17 @@
    },
    "platforms": {
     "YT": {
-     "total_video": 21,
+     "total_video": 23,
      "total_views": 1272,
      "video": [
+      {
+       "judul": "No Rewards, No Applause — Keep Working",
+       "views": null
+      },
+      {
+       "judul": "Nick Cannon Reached His Goals Years Ago",
+       "views": null
+      },
       {
        "judul": "Nick Cannon on a $1M-a-Month Overhead",
        "views": 2
@@ -171,7 +179,7 @@
     }
    },
    "ig": {
-    "count": 24,
+    "count": 26,
     "titles": [
      "Mo Gawdat — UBI $16,000",
      "Nico Grigg — tidur di dalam water slide",
@@ -183,6 +191,8 @@
      "Science of Making It — studi MIT goal-setting tidak ada",
      "Mo Gawdat — brainwashed West superior",
      "WorldsFirst — botol wine dibawa pulang",
+     "Nick Cannon on reaching his goals years ago | Aspire with Emma Grede",
+     "No rewards. No applause. Keep working.",
      "Aspire — Nick Cannon overhead $1M/bulan",
      "Hey Girls — Kevin Jonas air out grievances",
      "Other Side of Hard — Shawn Johnson East quit",
@@ -238,6 +248,14 @@
      {
       "judul": "WorldsFirst — botol wine dibawa pulang",
       "views": 1
+     },
+     {
+      "judul": "Nick Cannon on reaching his goals years ago | Aspire with Emma Grede",
+      "views": 0
+     },
+     {
+      "judul": "No rewards. No applause. Keep working.",
+      "views": 0
      },
      {
       "judul": "Aspire — Nick Cannon overhead $1M/bulan",
@@ -597,8 +615,9 @@
     }
    },
    "ig": {
-    "count": 34,
+    "count": 35,
     "titles": [
+     "Back To Life by Verb\n#BackToLife #Verb",
      "Gimme That Shit Hard @davidguetta @sethhills #GimmeThatShitHard #DavidGuetta #SethHills #Seth #Hills #David #Guetta",
      "dash emzed - another hit Some connections hurt. And you keep going back anyway. @dashemzed #AnotherHit #DashEmzed #ToxicLove #ShipEdit #MovieEdit #PeopleWeMeetOnVacation #MusicVibes #ExploreMusic",
      "What city are you repping? ANEESA - What City. GTA VI Vice City nights. #GTA6 #GTA6trailer #GTA6gameplay #GTA #gaming #WhatCity #Aneesa #MusicVibes #ExploreMusic",
@@ -635,6 +654,10 @@
      "Shawang by Jamie Jones x Emmanuel Jal\n\nIbiza knows the vibe..🔥\n\n📍 Ibiza, Spain\n\n@jamiejonesmusic @emmanueljal @helixrecs\n\n#shawang #jamiejones #emmanueljal #helixrecords #ibiza"
     ],
     "reels": [
+     {
+      "judul": "Back To Life by Verb\n#BackToLife #Verb",
+      "views": 0
+     },
      {
       "judul": "Gimme That Shit Hard @davidguetta @sethhills #GimmeThatShitHard #DavidGuetta #SethHills #Seth #Hills #David #Guetta",
       "views": 11
@@ -783,9 +806,13 @@
    },
    "platforms": {
     "YT": {
-     "total_video": 7,
+     "total_video": 8,
      "total_views": 515,
      "video": [
+      {
+       "judul": "New Roblox games are 16+ only — real players, paid playtime: bloxg.com/clip",
+       "views": null
+      },
       {
        "judul": "Your game has 0 players? Get real feedback + analytics BLOXG 👉 bloxg.com/clip #roblox #bloxg",
        "views": 1
