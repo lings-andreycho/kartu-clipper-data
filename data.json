@@ -1,5 +1,5 @@
 {
- "updated": "25 Dec 2026, 12.51 WIB",
+ "updated": "25 Dec 2026, 13.59 WIB",
  "clippers": {
   "ROBIN": {
    "niche": "Podcast",
@@ -109,7 +109,7 @@
     },
     "TT": {
      "total_video": 16,
-     "total_views": 4062,
+     "total_views": 4063,
      "video": [
       {
        "judul": "Loneliness is not a coincidence. Mo Gawdat says it was systemically c...",
@@ -117,7 +117,7 @@
       },
       {
        "judul": "Benzino says Eminem isn't with the culture because he does no intervi...",
-       "views": 485
+       "views": 486
       },
       {
        "judul": "No meetings on Fridays for almost 8 years. Miki Agrawal on The Mindfu...",
@@ -845,7 +845,7 @@
     },
     "TT": {
      "total_video": 9,
-     "total_views": 2779,
+     "total_views": 2802,
      "video": [
       {
        "judul": "3 MCU characters with unique movie tie-ins in Marvel Contest of Champ...",
@@ -881,7 +881,7 @@
       },
       {
        "judul": "One prompt. A whole village inside a snow globe. Built in Roblox with...",
-       "views": 19
+       "views": 42
       }
      ]
     }
