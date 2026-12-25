@@ -1,5 +1,5 @@
 {
- "updated": "25 Dec 2026, 20.51 WIB",
+ "updated": "25 Dec 2026, 21.44 WIB",
  "clippers": {
   "ROBIN": {
    "niche": "Podcast",
@@ -189,9 +189,9 @@
      "Alvaro Gellings — bayar utang 500K, gaji nol",
      "Q — surfboard crypto trading",
      "Science of Making It — studi MIT goal-setting tidak ada",
+     "Nick Cannon on reaching his goals years ago | Aspire with Emma Grede",
      "Mo Gawdat — brainwashed West superior",
      "WorldsFirst — botol wine dibawa pulang",
-     "Nick Cannon on reaching his goals years ago | Aspire with Emma Grede",
      "No rewards. No applause. Keep working.",
      "Aspire — Nick Cannon overhead $1M/bulan",
      "Hey Girls — Kevin Jonas air out grievances",
@@ -242,16 +242,16 @@
       "views": 22
      },
      {
+      "judul": "Nick Cannon on reaching his goals years ago | Aspire with Emma Grede",
+      "views": 1
+     },
+     {
       "judul": "Mo Gawdat — brainwashed West superior",
       "views": 1
      },
      {
       "judul": "WorldsFirst — botol wine dibawa pulang",
       "views": 1
-     },
-     {
-      "judul": "Nick Cannon on reaching his goals years ago | Aspire with Emma Grede",
-      "views": 0
      },
      {
       "judul": "No rewards. No applause. Keep working.",
@@ -656,7 +656,7 @@
     "reels": [
      {
       "judul": "Back To Life by Verb\n#BackToLife #Verb",
-      "views": 0
+      "views": 2
      },
      {
       "judul": "Gimme That Shit Hard @davidguetta @sethhills #GimmeThatShitHard #DavidGuetta #SethHills #Seth #Hills #David #Guetta",
@@ -845,7 +845,7 @@
     },
     "TT": {
      "total_video": 9,
-     "total_views": 2821,
+     "total_views": 2823,
      "video": [
       {
        "judul": "3 MCU characters with unique movie tie-ins in Marvel Contest of Champ...",
@@ -877,7 +877,7 @@
       },
       {
        "judul": "One prompt. A whole village inside a snow globe. Built in Roblox with...",
-       "views": 61
+       "views": 63
       },
       {
        "judul": "Red Hair King in Anime Genesis is INSANE 🔥 Out now on Roblox and free...",
@@ -939,7 +939,7 @@
      "video": []
     },
     "TT": {
-     "error": "ERROR: [tiktok:user] viola_finance_clip: This account does not have any videos posted",
+     "error": "ERROR: [tiktok:user] viola_finance_clip: Unable to extract secondary user ID. If you are able to get the channel_id from a video posted by this user, try using \"tiktokuser:channel_id\" as the input URL",
      "total_video": 0,
      "total_views": 0,
      "video": []
