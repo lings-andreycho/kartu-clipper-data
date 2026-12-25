@@ -1,5 +1,5 @@
 {
- "updated": "25 Dec 2026, 15.53 WIB",
+ "updated": "25 Dec 2026, 16.45 WIB",
  "clippers": {
   "ROBIN": {
    "niche": "Podcast",
@@ -845,7 +845,7 @@
     },
     "TT": {
      "total_video": 9,
-     "total_views": 2818,
+     "total_views": 2819,
      "video": [
       {
        "judul": "3 MCU characters with unique movie tie-ins in Marvel Contest of Champ...",
@@ -881,7 +881,7 @@
       },
       {
        "judul": "One prompt. A whole village inside a snow globe. Built in Roblox with...",
-       "views": 58
+       "views": 59
       }
      ]
     }
