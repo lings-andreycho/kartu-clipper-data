@@ -1,5 +1,5 @@
 {
- "updated": "26 Dec 2026, 21.31 WIB",
+ "updated": "26 Dec 2026, 22.31 WIB",
  "clippers": {
   "ROBIN": {
    "niche": "Podcast",
@@ -866,7 +866,7 @@
     },
     "TT": {
      "total_video": 10,
-     "total_views": 2931,
+     "total_views": 2932,
      "video": [
       {
        "judul": "3 MCU characters with unique movie tie-ins in Marvel Contest of Champ...",
@@ -898,7 +898,7 @@
       },
       {
        "judul": "One prompt. A whole village inside a snow globe. Built in Roblox with...",
-       "views": 96
+       "views": 97
       },
       {
        "judul": "Stop guessing why players leave your game. Real players rate it and l...",
@@ -1007,9 +1007,16 @@
     }
    },
    "ig": {
-    "count": 0,
-    "titles": [],
-    "reels": []
+    "count": 1,
+    "titles": [
+     "3 habits that make your workday lighter. Start with one clear priority, write it down, and end with…"
+    ],
+    "reels": [
+     {
+      "judul": "3 habits that make your workday lighter. Start with one clear priority, write it down, and end with…",
+      "views": 0
+     }
+    ]
    }
   }
  }
