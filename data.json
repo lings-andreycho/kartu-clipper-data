@@ -1,5 +1,5 @@
 {
- "updated": "26 Dec 2026, 18.30 WIB",
+ "updated": "26 Dec 2026, 19.43 WIB",
  "clippers": {
   "ROBIN": {
    "niche": "Podcast",
@@ -477,7 +477,7 @@
     },
     "TT": {
      "total_video": 35,
-     "total_views": 2845,
+     "total_views": 2846,
      "video": [
       {
        "judul": "they don't make shows like this anymore. Beeson — Worse Not Better.  ...",
@@ -537,7 +537,7 @@
       },
       {
        "judul": "Good Girls and Cowgirls by Zach Top #zachtop #country #australia #sum...",
-       "views": 82
+       "views": 83
       },
       {
        "judul": "WAIT... SANTA IS A BANANA? 🍌🎅 Banana Santana — Santa Santana (Leave O...",
@@ -866,7 +866,7 @@
     },
     "TT": {
      "total_video": 10,
-     "total_views": 2924,
+     "total_views": 2926,
      "video": [
       {
        "judul": "3 MCU characters with unique movie tie-ins in Marvel Contest of Champ...",
@@ -898,7 +898,7 @@
       },
       {
        "judul": "One prompt. A whole village inside a snow globe. Built in Roblox with...",
-       "views": 89
+       "views": 91
       },
       {
        "judul": "Stop guessing why players leave your game. Real players rate it and l...",
@@ -969,10 +969,14 @@
      "video": []
     },
     "TT": {
-     "error": "ERROR: [tiktok:user] viola_finance_clip: This account does not have any videos posted",
-     "total_video": 0,
+     "total_video": 1,
      "total_views": 0,
-     "video": []
+     "video": [
+      {
+       "judul": "He caught it with a BACKFLIP 😱 @coach.rac  #baseball #savannahbananas...",
+       "views": 0
+      }
+     ]
     }
    },
    "ig": {
