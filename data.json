@@ -1,5 +1,5 @@
 {
- "updated": "26 Dec 2026, 09.44 WIB",
+ "updated": "26 Dec 2026, 10.43 WIB",
  "clippers": {
   "ROBIN": {
    "niche": "Podcast",
@@ -477,7 +477,7 @@
     },
     "TT": {
      "total_video": 35,
-     "total_views": 2784,
+     "total_views": 2805,
      "video": [
       {
        "judul": "they don't make shows like this anymore. Beeson — Worse Not Better.  ...",
@@ -549,7 +549,7 @@
       },
       {
        "judul": "Good Girls and Cowgirls by Zach Top #zachtop #country #australia #sum...",
-       "views": 21
+       "views": 42
       },
       {
        "judul": "Love is... learning a whole new language just to ask her to marry you...",
@@ -819,9 +819,17 @@
    },
    "platforms": {
     "YT": {
-     "total_video": 8,
-     "total_views": 515,
+     "total_video": 10,
+     "total_views": 524,
      "video": [
+      {
+       "judul": "Why players leave your game? Get real feedback: bloxg.com/clip",
+       "views": null
+      },
+      {
+       "judul": "OneState - The Social RolePlay game on Google Play and App Store",
+       "views": 9
+      },
       {
        "judul": "New Roblox games are 16+ only — real players, paid playtime: bloxg.com/clip",
        "views": null
@@ -857,8 +865,8 @@
      ]
     },
     "TT": {
-     "total_video": 9,
-     "total_views": 2828,
+     "total_video": 10,
+     "total_views": 2836,
      "video": [
       {
        "judul": "3 MCU characters with unique movie tie-ins in Marvel Contest of Champ...",
@@ -890,18 +898,23 @@
       },
       {
        "judul": "One prompt. A whole village inside a snow globe. Built in Roblox with...",
-       "views": 68
+       "views": 69
       },
       {
        "judul": "Red Hair King in Anime Genesis is INSANE 🔥 Out now on Roblox and free...",
        "views": 61
+      },
+      {
+       "judul": "Stop guessing why players leave your game. Real players rate it and l...",
+       "views": 7
       }
      ]
     }
    },
    "ig": {
-    "count": 6,
+    "count": 7,
     "titles": [
+     "OneState - The Social RolePlay game on Google Play and App Store",
      "One prompt. A whole village inside a snow globe. Built in Roblox with Revix — try it at revix.tech",
      "Red Hair King in Anime Genesis is INSANE 🔥 Out now on Roblox and free to play!",
      "OneState - The Social RolePlay game on Google Play and App Store",
@@ -910,6 +923,10 @@
      "Doctor Doom, Spider-Man Noir, Cosmic Ghost Rider… which of these 5 playable Marvel Contest of Champions picks surprised you most? #mcoc"
     ],
     "reels": [
+     {
+      "judul": "OneState - The Social RolePlay game on Google Play and App Store",
+      "views": 0
+     },
      {
       "judul": "One prompt. A whole village inside a snow globe. Built in Roblox with Revix — try it at revix.tech",
       "views": 0
