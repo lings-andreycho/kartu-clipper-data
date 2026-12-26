@@ -1,5 +1,5 @@
 {
- "updated": "26 Dec 2026, 06.32 WIB",
+ "updated": "26 Dec 2026, 07.55 WIB",
  "clippers": {
   "ROBIN": {
    "niche": "Podcast",
@@ -10,9 +10,13 @@
    },
    "platforms": {
     "YT": {
-     "total_video": 23,
+     "total_video": 24,
      "total_views": 1272,
      "video": [
+      {
+       "judul": "Howard Lutnick Only Hires People He Loves",
+       "views": null
+      },
       {
        "judul": "No Rewards, No Applause — Keep Working",
        "views": null
@@ -472,8 +476,8 @@
      ]
     },
     "TT": {
-     "total_video": 34,
-     "total_views": 2762,
+     "total_video": 35,
+     "total_views": 2766,
      "video": [
       {
        "judul": "they don't make shows like this anymore. Beeson — Worse Not Better.  ...",
@@ -550,6 +554,10 @@
       {
        "judul": "This chorus stays in my head — If I Need To Beg by BERA 🎧 #BERA #IfIN...",
        "views": 9
+      },
+      {
+       "judul": "Good Girls and Cowgirls by Zach Top #zachtop #country #australia #sum...",
+       "views": 4
       },
       {
        "judul": "HUGEL, SEGA ofc - Let Me Drive wish you were here #hugel #letmedrive ...",
@@ -845,7 +853,7 @@
     },
     "TT": {
      "total_video": 9,
-     "total_views": 2825,
+     "total_views": 2827,
      "video": [
       {
        "judul": "3 MCU characters with unique movie tie-ins in Marvel Contest of Champ...",
@@ -877,7 +885,7 @@
       },
       {
        "judul": "One prompt. A whole village inside a snow globe. Built in Roblox with...",
-       "views": 65
+       "views": 67
       },
       {
        "judul": "Red Hair King in Anime Genesis is INSANE 🔥 Out now on Roblox and free...",
