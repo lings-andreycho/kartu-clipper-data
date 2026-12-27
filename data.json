@@ -1,5 +1,5 @@
 {
- "updated": "27 Dec 2026, 06.29 WIB",
+ "updated": "27 Dec 2026, 07.53 WIB",
  "clippers": {
   "ROBIN": {
    "niche": "Podcast",
@@ -10,9 +10,17 @@
    },
    "platforms": {
     "YT": {
-     "total_video": 24,
+     "total_video": 26,
      "total_views": 1272,
      "video": [
+      {
+       "judul": "24 Years Old, 100-200M Revenue a Year",
+       "views": null
+      },
+      {
+       "judul": "Howard Lutnick Gave Each Exec $25-50 Million",
+       "views": null
+      },
       {
        "judul": "Howard Lutnick Only Hires People He Loves",
        "views": null
@@ -113,8 +121,12 @@
     },
     "TT": {
      "total_video": 16,
-     "total_views": 1789,
+     "total_views": 4065,
      "video": [
+      {
+       "judul": "Loneliness is not a coincidence. Mo Gawdat says it was systemically c...",
+       "views": 498
+      },
       {
        "judul": "Benzino says Eminem isn't with the culture because he does no intervi...",
        "views": 486
@@ -124,66 +136,62 @@
        "views": 444
       },
       {
+       "judul": "\"Do you want to get married?\" \"NO.\" He says most marriages end in div...",
+       "views": 359
+      },
+      {
+       "judul": "A 13-year-old found a $14M buyer on YouTube 😳 Her mom's own agent nev...",
+       "views": 263
+      },
+      {
+       "judul": "A church making $1 million a year — from its parking lot. Mark Deymaz...",
+       "views": 262
+      },
+      {
        "judul": "Willie (co-founder of Press On Ventures) says it straight: if you own...",
        "views": 258
+      },
+      {
+       "judul": "Only 10% of reality is physical. Gurudev Sri Sri Ravi Shankar on cons...",
+       "views": 236
+      },
+      {
+       "judul": "\"I was brainwashed to believe that the West is superior.\" Mo Gawdat: ...",
+       "views": 223
       },
       {
        "judul": "\"Most people don't realize this\" — Mo Gawdat says the top 7 companies...",
        "views": 218
       },
       {
+       "judul": "He was 11 when he had to become dad, big brother AND therapist — whil...",
+       "views": 178
+      },
+      {
        "judul": "She brought a bottle of wine to the party… then tried to take it home...",
        "views": 151
+      },
+      {
+       "judul": "\"Do you really need certification if you're smarter than everyone els...",
+       "views": 140
       },
       {
        "judul": "Most people blame the waves. The pros just have a better surfboard. T...",
        "views": 122
       },
       {
+       "judul": "Trevor G. Blake says the famous MIT goal-setting study never existed....",
+       "views": 117
+      },
+      {
        "judul": "The math doesn't add up. Pay every US adult $16,000 a year and the bi...",
        "views": 110
-      },
-      {
-       "judul": "\"I was brainwashed to believe that the West is superior.\" Mo Gawdat: ...",
-       "views": 0
-      },
-      {
-       "judul": "Trevor G. Blake says the famous MIT goal-setting study never existed....",
-       "views": 0
-      },
-      {
-       "judul": "\"Do you want to get married?\" \"NO.\" He says most marriages end in div...",
-       "views": 0
-      },
-      {
-       "judul": "\"Do you really need certification if you're smarter than everyone els...",
-       "views": 0
-      },
-      {
-       "judul": "Loneliness is not a coincidence. Mo Gawdat says it was systemically c...",
-       "views": 0
-      },
-      {
-       "judul": "Only 10% of reality is physical. Gurudev Sri Sri Ravi Shankar on cons...",
-       "views": 0
-      },
-      {
-       "judul": "A 13-year-old found a $14M buyer on YouTube 😳 Her mom's own agent nev...",
-       "views": 0
-      },
-      {
-       "judul": "He was 11 when he had to become dad, big brother AND therapist — whil...",
-       "views": 0
-      },
-      {
-       "judul": "A church making $1 million a year — from its parking lot. Mark Deymaz...",
-       "views": 0
       }
      ]
     }
    },
    "ig": {
-    "count": 26,
+    "count": 27,
     "titles": [
      "Mo Gawdat — UBI $16,000",
      "Nico Grigg — tidur di dalam water slide",
@@ -196,6 +204,7 @@
      "Nick Cannon on reaching his goals years ago | Aspire with Emma Grede",
      "Mo Gawdat — brainwashed West superior",
      "WorldsFirst — botol wine dibawa pulang",
+     "24-25 years old. Making 100-200 million revenue per year. After only two to thre",
      "No rewards. No applause. Keep working.",
      "Aspire — Nick Cannon overhead $1M/bulan",
      "Hey Girls — Kevin Jonas air out grievances",
@@ -256,6 +265,10 @@
      {
       "judul": "WorldsFirst — botol wine dibawa pulang",
       "views": 1
+     },
+     {
+      "judul": "24-25 years old. Making 100-200 million revenue per year. After only two to thre",
+      "views": 0
      },
      {
       "judul": "No rewards. No applause. Keep working.",
@@ -476,8 +489,8 @@
      ]
     },
     "TT": {
-     "total_video": 35,
-     "total_views": 2859,
+     "total_video": 37,
+     "total_views": 2877,
      "video": [
       {
        "judul": "they don't make shows like this anymore. Beeson — Worse Not Better.  ...",
@@ -520,16 +533,16 @@
        "views": 109
       },
       {
+       "judul": "Good Girls and Cowgirls by Zach Top #zachtop #country #australia #sum...",
+       "views": 98
+      },
+      {
        "judul": "I CAN'T BELIEVE THIS HAPPENED AT A CONCERT... the confetti, the crowd...",
        "views": 98
       },
       {
        "judul": "told myself I'd leave by midnight. ZHU & KamJam — Party Goin' #zhu #P...",
        "views": 98
-      },
-      {
-       "judul": "Good Girls and Cowgirls by Zach Top #zachtop #country #australia #sum...",
-       "views": 92
       },
       {
        "judul": "Creeds — Oh my Dayz @hummclipping  #Creeds #OhMyDayz #MusicTok #SongR...",
@@ -550,6 +563,10 @@
       {
        "judul": "These 2 voices together. #kameronmarlowe #country #ellalangley",
        "views": 73
+      },
+      {
+       "judul": "Chris Stapleton + Mumford & Sons live at the CMAs performing Here #mu...",
+       "views": 11
       },
       {
        "judul": "Love is... learning a whole new language just to ask her to marry you...",
@@ -574,6 +591,10 @@
       {
        "judul": "every mile away from her. / Dillon Carmichael — Runnin' From Me / #Di...",
        "views": 2
+      },
+      {
+       "judul": "Seelenfrieden by Benco #Benco #Seelenfrieden #MusicTok #SongRecommend...",
+       "views": 1
       },
       {
        "judul": "Vice City never looked this good. Lucia and Jason, back where it all ...",
@@ -866,7 +887,7 @@
     },
     "TT": {
      "total_video": 10,
-     "total_views": 2945,
+     "total_views": 2949,
      "video": [
       {
        "judul": "3 MCU characters with unique movie tie-ins in Marvel Contest of Champ...",
@@ -898,7 +919,7 @@
       },
       {
        "judul": "One prompt. A whole village inside a snow globe. Built in Roblox with...",
-       "views": 110
+       "views": 114
       },
       {
        "judul": "Stop guessing why players leave your game. Real players rate it and l...",
@@ -969,9 +990,13 @@
      "video": []
     },
     "TT": {
-     "total_video": 1,
+     "total_video": 2,
      "total_views": 0,
      "video": [
+      {
+       "judul": "20 years old, Dutch AND Moroccan — which country will he choose? Yous...",
+       "views": 0
+      },
       {
        "judul": "He caught it with a BACKFLIP 😱 @coach.rac  #baseball #savannahbananas...",
        "views": 0
