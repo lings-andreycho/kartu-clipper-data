@@ -1,5 +1,5 @@
 {
- "updated": "27 Dec 2026, 10.47 WIB",
+ "updated": "27 Dec 2026, 11.48 WIB",
  "clippers": {
   "ROBIN": {
    "niche": "Podcast",
@@ -490,7 +490,7 @@
     },
     "TT": {
      "total_video": 37,
-     "total_views": 3002,
+     "total_views": 3005,
      "video": [
       {
        "judul": "they don't make shows like this anymore. Beeson — Worse Not Better.  ...",
@@ -570,7 +570,7 @@
       },
       {
        "judul": "Seelenfrieden by Benco #Benco #Seelenfrieden #MusicTok #SongRecommend...",
-       "views": 65
+       "views": 68
       },
       {
        "judul": "Love is... learning a whole new language just to ask her to marry you...",
@@ -895,7 +895,7 @@
     },
     "TT": {
      "total_video": 12,
-     "total_views": 2985,
+     "total_views": 3025,
      "video": [
       {
        "judul": "3 MCU characters with unique movie tie-ins in Marvel Contest of Champ...",
@@ -931,7 +931,7 @@
       },
       {
        "judul": "Stop guessing why players leave your game. Real players rate it and l...",
-       "views": 76
+       "views": 80
       },
       {
        "judul": "Red Hair King in Anime Genesis is INSANE 🔥 Out now on Roblox and free...",
@@ -939,11 +939,11 @@
       },
       {
        "judul": "#ad Coinbase just dropped 100 gifted subs live and the reaction says ...",
-       "views": 17
+       "views": 38
       },
       {
        "judul": "Ask players what to add next. Real ratings and written replies from r...",
-       "views": 17
+       "views": 32
       }
      ]
     }
@@ -1006,12 +1006,16 @@
      "video": []
     },
     "TT": {
-     "total_video": 2,
-     "total_views": 64,
+     "total_video": 3,
+     "total_views": 66,
      "video": [
       {
        "judul": "20 years old, Dutch AND Moroccan — which country will he choose? Yous...",
-       "views": 64
+       "views": 66
+      },
+      {
+       "judul": "Wemby a loser?? The take that started it all @truth_hurts_show  #NBA ...",
+       "views": 0
       },
       {
        "judul": "He caught it with a BACKFLIP 😱 @coach.rac  #baseball #savannahbananas...",
@@ -1048,14 +1052,19 @@
     }
    },
    "ig": {
-    "count": 1,
+    "count": 2,
     "titles": [
+     "A simple way to plan your week. One main goal, one first step, and room to breathe. Small steps, re…",
      "3 habits that make your workday lighter. Start with one clear priority, write it down, and end with…"
     ],
     "reels": [
      {
-      "judul": "3 habits that make your workday lighter. Start with one clear priority, write it down, and end with…",
+      "judul": "A simple way to plan your week. One main goal, one first step, and room to breathe. Small steps, re…",
       "views": 0
+     },
+     {
+      "judul": "3 habits that make your workday lighter. Start with one clear priority, write it down, and end with…",
+      "views": 20
      }
     ]
    }
