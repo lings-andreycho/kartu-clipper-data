@@ -1,5 +1,5 @@
 {
- "updated": "28 Dec 2026, 06.30 WIB",
+ "updated": "28 Dec 2026, 07.59 WIB",
  "clippers": {
   "ROBIN": {
    "niche": "Podcast",
@@ -10,9 +10,17 @@
    },
    "platforms": {
     "YT": {
-     "total_video": 26,
+     "total_video": 28,
      "total_views": 1272,
      "video": [
+      {
+       "judul": "Mo Gawdat: China Said No to AI Layoffs",
+       "views": null
+      },
+      {
+       "judul": "Howard Lutnick Sent $92 Million to the Families",
+       "views": null
+      },
       {
        "judul": "24 Years Old, 100-200M Revenue a Year",
        "views": null
@@ -191,7 +199,7 @@
     }
    },
    "ig": {
-    "count": 27,
+    "count": 28,
     "titles": [
      "Mo Gawdat — UBI $16,000",
      "Nico Grigg — tidur di dalam water slide",
@@ -204,6 +212,7 @@
      "Nick Cannon on reaching his goals years ago | Aspire with Emma Grede",
      "Mo Gawdat — brainwashed West superior",
      "WorldsFirst — botol wine dibawa pulang",
+     "China said no to firing people for AI. Train them instead, so humans plus AI pro",
      "24-25 years old. Making 100-200 million revenue per year. After only two to thre",
      "No rewards. No applause. Keep working.",
      "Aspire — Nick Cannon overhead $1M/bulan",
@@ -265,6 +274,10 @@
      {
       "judul": "WorldsFirst — botol wine dibawa pulang",
       "views": 1
+     },
+     {
+      "judul": "China said no to firing people for AI. Train them instead, so humans plus AI pro",
+      "views": 0
      },
      {
       "judul": "24-25 years old. Making 100-200 million revenue per year. After only two to thre",
@@ -489,8 +502,8 @@
      ]
     },
     "TT": {
-     "total_video": 37,
-     "total_views": 3080,
+     "total_video": 38,
+     "total_views": 3108,
      "video": [
       {
        "judul": "they don't make shows like this anymore. Beeson — Worse Not Better.  ...",
@@ -525,12 +538,12 @@
        "views": 138
       },
       {
-       "judul": "Lola Lee by Rare Americans 🎵 Harley Quinn edit. #rareamericans  #lola...",
-       "views": 133
+       "judul": "Chris Stapleton + Mumford & Sons live at the CMAs performing Here #mu...",
+       "views": 134
       },
       {
-       "judul": "Chris Stapleton + Mumford & Sons live at the CMAs performing Here #mu...",
-       "views": 121
+       "judul": "Lola Lee by Rare Americans 🎵 Harley Quinn edit. #rareamericans  #lola...",
+       "views": 133
       },
       {
        "judul": "he painted every lyric of this song by hand. Joel Houston & AMXNRADIO...",
@@ -549,16 +562,16 @@
        "views": 98
       },
       {
+       "judul": "Seelenfrieden by Benco #Benco #Seelenfrieden #MusicTok #SongRecommend...",
+       "views": 91
+      },
+      {
        "judul": "My Only Vice OUT NOW #GTAVI #GTA6 #TheWeeknd #MyOnlyVice #OutNow",
        "views": 91
       },
       {
        "judul": "Creeds — Oh my Dayz @hummclipping  #Creeds #OhMyDayz #MusicTok #SongR...",
        "views": 91
-      },
-      {
-       "judul": "Seelenfrieden by Benco #Benco #Seelenfrieden #MusicTok #SongRecommend...",
-       "views": 90
       },
       {
        "judul": "WAIT... SANTA IS A BANANA? 🍌🎅 Banana Santana — Santa Santana (Leave O...",
@@ -571,6 +584,10 @@
       {
        "judul": "These 2 voices together. #kameronmarlowe #country #ellalangley",
        "views": 73
+      },
+      {
+       "judul": "POV: the drop hits at Creamfields 🔥 RESTRICTED b2b AZYR b2b BLK. Full...",
+       "views": 14
       },
       {
        "judul": "Love is... learning a whole new language just to ask her to marry you...",
@@ -900,12 +917,8 @@
     },
     "TT": {
      "total_video": 12,
-     "total_views": 3336,
+     "total_views": 1867,
      "video": [
-      {
-       "judul": "3 MCU characters with unique movie tie-ins in Marvel Contest of Champ...",
-       "views": 578
-      },
       {
        "judul": "Doctor Doom, Spider-Man Noir, Cosmic Ghost Rider… which of these 5 pl...",
        "views": 550
@@ -919,24 +932,8 @@
        "views": 370
       },
       {
-       "judul": "Your game has 0 players? Get real player feedback + analytics with BL...",
-       "views": 342
-      },
-      {
        "judul": "Nobody warned me about this job 😭🔥 #indiegame #coop #indiegames #offi...",
        "views": 290
-      },
-      {
-       "judul": "#ad Coinbase just dropped 100 gifted subs live and the reaction says ...",
-       "views": 234
-      },
-      {
-       "judul": "@callofduty DMZ is back in Modern Warfare 4. Drop into Hajin, loot up...",
-       "views": 178
-      },
-      {
-       "judul": "Ask players what to add next. Real ratings and written replies from r...",
-       "views": 137
       },
       {
        "judul": "One prompt. A whole village inside a snow globe. Built in Roblox with...",
@@ -949,6 +946,26 @@
       {
        "judul": "Red Hair King in Anime Genesis is INSANE 🔥 Out now on Roblox and free...",
        "views": 61
+      },
+      {
+       "judul": "#ad Coinbase just dropped 100 gifted subs live and the reaction says ...",
+       "views": 0
+      },
+      {
+       "judul": "Ask players what to add next. Real ratings and written replies from r...",
+       "views": 0
+      },
+      {
+       "judul": "Your game has 0 players? Get real player feedback + analytics with BL...",
+       "views": 0
+      },
+      {
+       "judul": "3 MCU characters with unique movie tie-ins in Marvel Contest of Champ...",
+       "views": 0
+      },
+      {
+       "judul": "@callofduty DMZ is back in Modern Warfare 4. Drop into Hajin, loot up...",
+       "views": 0
       }
      ]
     }
@@ -1016,12 +1033,16 @@
      "video": []
     },
     "TT": {
-     "total_video": 3,
-     "total_views": 72,
+     "total_video": 4,
+     "total_views": 75,
      "video": [
       {
        "judul": "20 years old, Dutch AND Moroccan — which country will he choose? Yous...",
-       "views": 72
+       "views": 75
+      },
+      {
+       "judul": "POV your outfit finally clicks ✨ Inspoy #fashion #outfit #style",
+       "views": 0
       },
       {
        "judul": "Wemby a loser?? The take that started it all @truth_hurts_show  #NBA ...",
