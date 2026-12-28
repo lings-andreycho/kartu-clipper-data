@@ -1,5 +1,5 @@
 {
- "updated": "28 Dec 2026, 07.59 WIB",
+ "updated": "28 Dec 2026, 09.03 WIB",
  "clippers": {
   "ROBIN": {
    "niche": "Podcast",
@@ -503,7 +503,7 @@
     },
     "TT": {
      "total_video": 38,
-     "total_views": 3108,
+     "total_views": 3125,
      "video": [
       {
        "judul": "they don't make shows like this anymore. Beeson — Worse Not Better.  ...",
@@ -534,12 +534,12 @@
        "views": 141
       },
       {
-       "judul": "in this town, everyone has something to hide. The Hunting Wives, song...",
-       "views": 138
+       "judul": "Chris Stapleton + Mumford & Sons live at the CMAs performing Here #mu...",
+       "views": 139
       },
       {
-       "judul": "Chris Stapleton + Mumford & Sons live at the CMAs performing Here #mu...",
-       "views": 134
+       "judul": "in this town, everyone has something to hide. The Hunting Wives, song...",
+       "views": 138
       },
       {
        "judul": "Lola Lee by Rare Americans 🎵 Harley Quinn edit. #rareamericans  #lola...",
@@ -563,7 +563,7 @@
       },
       {
        "judul": "Seelenfrieden by Benco #Benco #Seelenfrieden #MusicTok #SongRecommend...",
-       "views": 91
+       "views": 92
       },
       {
        "judul": "My Only Vice OUT NOW #GTAVI #GTA6 #TheWeeknd #MyOnlyVice #OutNow",
@@ -587,7 +587,7 @@
       },
       {
        "judul": "POV: the drop hits at Creamfields 🔥 RESTRICTED b2b AZYR b2b BLK. Full...",
-       "views": 14
+       "views": 25
       },
       {
        "judul": "Love is... learning a whole new language just to ask her to marry you...",
@@ -862,9 +862,13 @@
    },
    "platforms": {
     "YT": {
-     "total_video": 12,
+     "total_video": 13,
      "total_views": 524,
      "video": [
+      {
+       "judul": "Your game needs real players, not friends. Get honest feedback: bloxg.com/clip",
+       "views": null
+      },
       {
        "judul": "#ad Coinbase 100 gifted subs live — Mundo Dodgeball finals @coinbase #coinbase",
        "views": null
@@ -916,9 +920,13 @@
      ]
     },
     "TT": {
-     "total_video": 12,
-     "total_views": 1867,
+     "total_video": 13,
+     "total_views": 3402,
      "video": [
+      {
+       "judul": "3 MCU characters with unique movie tie-ins in Marvel Contest of Champ...",
+       "views": 578
+      },
       {
        "judul": "Doctor Doom, Spider-Man Noir, Cosmic Ghost Rider… which of these 5 pl...",
        "views": 550
@@ -932,8 +940,24 @@
        "views": 370
       },
       {
+       "judul": "Your game has 0 players? Get real player feedback + analytics with BL...",
+       "views": 342
+      },
+      {
        "judul": "Nobody warned me about this job 😭🔥 #indiegame #coop #indiegames #offi...",
        "views": 290
+      },
+      {
+       "judul": "#ad Coinbase just dropped 100 gifted subs live and the reaction says ...",
+       "views": 268
+      },
+      {
+       "judul": "@callofduty DMZ is back in Modern Warfare 4. Drop into Hajin, loot up...",
+       "views": 178
+      },
+      {
+       "judul": "Ask players what to add next. Real ratings and written replies from r...",
+       "views": 155
       },
       {
        "judul": "One prompt. A whole village inside a snow globe. Built in Roblox with...",
@@ -948,24 +972,8 @@
        "views": 61
       },
       {
-       "judul": "#ad Coinbase just dropped 100 gifted subs live and the reaction says ...",
-       "views": 0
-      },
-      {
-       "judul": "Ask players what to add next. Real ratings and written replies from r...",
-       "views": 0
-      },
-      {
-       "judul": "Your game has 0 players? Get real player feedback + analytics with BL...",
-       "views": 0
-      },
-      {
-       "judul": "3 MCU characters with unique movie tie-ins in Marvel Contest of Champ...",
-       "views": 0
-      },
-      {
-       "judul": "@callofduty DMZ is back in Modern Warfare 4. Drop into Hajin, loot up...",
-       "views": 0
+       "judul": "Your game needs real players, not friends. Get honest ratings and wri...",
+       "views": 14
       }
      ]
     }
@@ -1033,16 +1041,20 @@
      "video": []
     },
     "TT": {
-     "total_video": 4,
-     "total_views": 75,
+     "total_video": 5,
+     "total_views": 92,
      "video": [
       {
        "judul": "20 years old, Dutch AND Moroccan — which country will he choose? Yous...",
-       "views": 75
+       "views": 79
+      },
+      {
+       "judul": "Watch this defender 👀 Yousri El Anbri  #YousriElAnbri #VVVVenlo #Dima...",
+       "views": 11
       },
       {
        "judul": "POV your outfit finally clicks ✨ Inspoy #fashion #outfit #style",
-       "views": 0
+       "views": 2
       },
       {
        "judul": "Wemby a loser?? The take that started it all @truth_hurts_show  #NBA ...",
