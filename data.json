@@ -1,5 +1,5 @@
 {
- "updated": "28 Dec 2026, 19.54 WIB",
+ "updated": "28 Dec 2026, 21.01 WIB",
  "clippers": {
   "ROBIN": {
    "niche": "Podcast",
@@ -202,6 +202,7 @@
     "count": 28,
     "titles": [
      "Mo Gawdat — UBI $16,000",
+     "China said no to firing people for AI. Train them instead, so humans plus AI pro",
      "Nico Grigg — tidur di dalam water slide",
      "Lick The Rapper — Do you want to get married? NO",
      "Mo Gawdat — sertifikasi vs kecerdasan",
@@ -210,11 +211,10 @@
      "Q — surfboard crypto trading",
      "Science of Making It — studi MIT goal-setting tidak ada",
      "Nick Cannon on reaching his goals years ago | Aspire with Emma Grede",
+     "No rewards. No applause. Keep working.",
      "Mo Gawdat — brainwashed West superior",
      "WorldsFirst — botol wine dibawa pulang",
-     "China said no to firing people for AI. Train them instead, so humans plus AI pro",
      "24-25 years old. Making 100-200 million revenue per year. After only two to thre",
-     "No rewards. No applause. Keep working.",
      "Aspire — Nick Cannon overhead $1M/bulan",
      "Hey Girls — Kevin Jonas air out grievances",
      "Other Side of Hard — Shawn Johnson East quit",
@@ -234,6 +234,10 @@
      {
       "judul": "Mo Gawdat — UBI $16,000",
       "views": 160
+     },
+     {
+      "judul": "China said no to firing people for AI. Train them instead, so humans plus AI pro",
+      "views": 150
      },
      {
       "judul": "Nico Grigg — tidur di dalam water slide",
@@ -268,6 +272,10 @@
       "views": 1
      },
      {
+      "judul": "No rewards. No applause. Keep working.",
+      "views": 1
+     },
+     {
       "judul": "Mo Gawdat — brainwashed West superior",
       "views": 1
      },
@@ -276,15 +284,7 @@
       "views": 1
      },
      {
-      "judul": "China said no to firing people for AI. Train them instead, so humans plus AI pro",
-      "views": 0
-     },
-     {
       "judul": "24-25 years old. Making 100-200 million revenue per year. After only two to thre",
-      "views": 0
-     },
-     {
-      "judul": "No rewards. No applause. Keep working.",
       "views": 0
      },
      {
@@ -503,7 +503,7 @@
     },
     "TT": {
      "total_video": 38,
-     "total_views": 3209,
+     "total_views": 3210,
      "video": [
       {
        "judul": "they don't make shows like this anymore. Beeson — Worse Not Better.  ...",
@@ -551,7 +551,7 @@
       },
       {
        "judul": "POV: the drop hits at Creamfields 🔥 RESTRICTED b2b AZYR b2b BLK. Full...",
-       "views": 104
+       "views": 105
       },
       {
        "judul": "Good Girls and Cowgirls by Zach Top #zachtop #country #australia #sum...",
@@ -1042,15 +1042,15 @@
     },
     "TT": {
      "total_video": 7,
-     "total_views": 455,
+     "total_views": 467,
      "video": [
       {
        "judul": "Watch this defender 👀 Yousri El Anbri  #YousriElAnbri #VVVVenlo #Dima...",
-       "views": 132
+       "views": 135
       },
       {
        "judul": "He ran it DOWN 😱 @coach.rac #baseball #savannahbananas #sports",
-       "views": 120
+       "views": 126
       },
       {
        "judul": "20 years old, Dutch AND Moroccan — which country will he choose? Yous...",
@@ -1062,7 +1062,7 @@
       },
       {
        "judul": "POV your outfit finally clicks ✨ Inspoy #fashion #outfit #style",
-       "views": 48
+       "views": 51
       },
       {
        "judul": "Wemby a loser?? The take that started it all @truth_hurts_show  #NBA ...",
@@ -1113,11 +1113,11 @@
     "reels": [
      {
       "judul": "A great catcher is a leader. Kaden Borcherding on the work behind the plate. @baseball_lifestyle101…",
-      "views": 0
+      "views": 152
      },
      {
       "judul": "Small resets for a calmer evening. Clear one surface, write tomorrow's first task, and slow the las…",
-      "views": 1
+      "views": 3
      },
      {
       "judul": "A simple way to plan your week. One main goal, one first step, and room to breathe. Small steps, re…",
