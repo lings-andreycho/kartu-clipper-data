@@ -1,5 +1,5 @@
 {
- "updated": "29 Dec 2026, 06.38 WIB",
+ "updated": "29 Dec 2026, 08.41 WIB",
  "clippers": {
   "ROBIN": {
    "niche": "Podcast",
@@ -10,9 +10,17 @@
    },
    "platforms": {
     "YT": {
-     "total_video": 28,
+     "total_video": 30,
      "total_views": 1272,
      "video": [
+      {
+       "judul": "Mo Gawdat: Google's Toothbrush Test",
+       "views": null
+      },
+      {
+       "judul": "Howard Lutnick: Be Great at Something",
+       "views": null
+      },
       {
        "judul": "Mo Gawdat: China Said No to AI Layoffs",
        "views": null
@@ -503,7 +511,7 @@
     },
     "TT": {
      "total_video": 38,
-     "total_views": 3229,
+     "total_views": 3243,
      "video": [
       {
        "judul": "they don't make shows like this anymore. Beeson — Worse Not Better.  ...",
@@ -542,12 +550,12 @@
        "views": 139
       },
       {
-       "judul": "Lola Lee by Rare Americans 🎵 Harley Quinn edit. #rareamericans  #lola...",
+       "judul": "POV: the drop hits at Creamfields 🔥 RESTRICTED b2b AZYR b2b BLK. Full...",
        "views": 133
       },
       {
-       "judul": "POV: the drop hits at Creamfields 🔥 RESTRICTED b2b AZYR b2b BLK. Full...",
-       "views": 119
+       "judul": "Lola Lee by Rare Americans 🎵 Harley Quinn edit. #rareamericans  #lola...",
+       "views": 133
       },
       {
        "judul": "he painted every lyric of this song by hand. Joel Houston & AMXNRADIO...",
@@ -862,9 +870,17 @@
    },
    "platforms": {
     "YT": {
-     "total_video": 13,
+     "total_video": 15,
      "total_views": 524,
      "video": [
+      {
+       "judul": "Steal the egg, outrun the guardian 😭🐉 Would you make it home?",
+       "views": null
+      },
+      {
+       "judul": "282 hours played, 57 written replies. Real players tell you what to fix next: bloxg.com/clip",
+       "views": null
+      },
       {
        "judul": "Your game needs real players, not friends. Get honest feedback: bloxg.com/clip",
        "views": null
@@ -920,8 +936,8 @@
      ]
     },
     "TT": {
-     "total_video": 13,
-     "total_views": 3497,
+     "total_video": 15,
+     "total_views": 3529,
      "video": [
       {
        "judul": "3 MCU characters with unique movie tie-ins in Marvel Contest of Champ...",
@@ -974,6 +990,14 @@
       {
        "judul": "Red Hair King in Anime Genesis is INSANE 🔥 Out now on Roblox and free...",
        "views": 61
+      },
+      {
+       "judul": "Steal the egg, outrun the guardian 😭🐉 Would you make it home? Game na...",
+       "views": 17
+      },
+      {
+       "judul": "282 hours played, 57 written replies. Real players tell you what to f...",
+       "views": 15
       }
      ]
     }
@@ -1041,20 +1065,20 @@
      "video": []
     },
     "TT": {
-     "total_video": 7,
-     "total_views": 518,
+     "total_video": 8,
+     "total_views": 572,
      "video": [
       {
        "judul": "Watch this defender 👀 Yousri El Anbri  #YousriElAnbri #VVVVenlo #Dima...",
-       "views": 154
+       "views": 175
       },
       {
        "judul": "He ran it DOWN 😱 @coach.rac #baseball #savannahbananas #sports",
-       "views": 140
+       "views": 149
       },
       {
        "judul": "The timer hits 00:00 in the red room 👀 @austinmillz #austinmillz",
-       "views": 82
+       "views": 87
       },
       {
        "judul": "20 years old, Dutch AND Moroccan — which country will he choose? Yous...",
@@ -1063,6 +1087,10 @@
       {
        "judul": "POV your outfit finally clicks ✨ Inspoy #fashion #outfit #style",
        "views": 62
+      },
+      {
+       "judul": "£11.40 and a 40-minute queue… worth it? 👀 @glambyflo #london #christm...",
+       "views": 19
       },
       {
        "judul": "Wemby a loser?? The take that started it all @truth_hurts_show  #NBA ...",
