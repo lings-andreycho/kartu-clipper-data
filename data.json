@@ -1,5 +1,5 @@
 {
- "updated": "30 Dec 2026, 06.34 WIB",
+ "updated": "30 Dec 2026, 07.54 WIB",
  "clippers": {
   "ROBIN": {
    "niche": "Podcast",
@@ -10,9 +10,17 @@
    },
    "platforms": {
     "YT": {
-     "total_video": 30,
+     "total_video": 32,
      "total_views": 1272,
      "video": [
+      {
+       "judul": "Mo Gawdat: Dating Apps Want You Single",
+       "views": null
+      },
+      {
+       "judul": "Howard Lutnick: Learn to Pivot",
+       "views": null
+      },
       {
        "judul": "Mo Gawdat: Google's Toothbrush Test",
        "views": null
@@ -875,9 +883,13 @@
    },
    "platforms": {
     "YT": {
-     "total_video": 15,
+     "total_video": 16,
      "total_views": 524,
      "video": [
+      {
+       "judul": "Stop shipping your Roblox game blind. Get real ratings: bloxg.com/clip",
+       "views": null
+      },
       {
        "judul": "Steal the egg, outrun the guardian 😭🐉 Would you make it home?",
        "views": null
@@ -941,7 +953,7 @@
      ]
     },
     "TT": {
-     "total_video": 15,
+     "total_video": 16,
      "total_views": 3710,
      "video": [
       {
@@ -1003,6 +1015,10 @@
       {
        "judul": "Red Hair King in Anime Genesis is INSANE 🔥 Out now on Roblox and free...",
        "views": 61
+      },
+      {
+       "judul": "#ad 100 gifted subs mid-finals and the reaction says it all 😭🔥 League...",
+       "views": 0
       }
      ]
     }
@@ -1075,12 +1091,12 @@
      "video": []
     },
     "TT": {
-     "total_video": 9,
-     "total_views": 1027,
+     "total_video": 10,
+     "total_views": 1034,
      "video": [
       {
        "judul": "T BIRD movie streaming now 👀 #tbird #movie #film",
-       "views": 258
+       "views": 263
       },
       {
        "judul": "£11.40 and a 40-minute queue… worth it? 👀 @glambyflo #london #christm...",
@@ -1105,6 +1121,10 @@
       {
        "judul": "POV your outfit finally clicks ✨ Inspoy #fashion #outfit #style",
        "views": 62
+      },
+      {
+       "judul": "Color & style analysis, then the try-on ✨ Inspoy #fashion #outfit #style",
+       "views": 2
       },
       {
        "judul": "Wemby a loser?? The take that started it all @truth_hurts_show  #NBA ...",
