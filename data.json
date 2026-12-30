@@ -1,5 +1,5 @@
 {
- "updated": "30 Dec 2026, 07.54 WIB",
+ "updated": "30 Dec 2026, 08.57 WIB",
  "clippers": {
   "ROBIN": {
    "niche": "Podcast",
@@ -883,9 +883,13 @@
    },
    "platforms": {
     "YT": {
-     "total_video": 16,
+     "total_video": 17,
      "total_views": 524,
      "video": [
+      {
+       "judul": "#ad 100 gifted subs mid-finals and the reaction says it all 😭🔥 @coinbase #coinbase",
+       "views": null
+      },
       {
        "judul": "Stop shipping your Roblox game blind. Get real ratings: bloxg.com/clip",
        "views": null
@@ -954,7 +958,7 @@
     },
     "TT": {
      "total_video": 16,
-     "total_views": 3710,
+     "total_views": 3445,
      "video": [
       {
        "judul": "3 MCU characters with unique movie tie-ins in Marvel Contest of Champ...",
@@ -997,14 +1001,6 @@
        "views": 146
       },
       {
-       "judul": "One prompt. A whole village inside a snow globe. Built in Roblox with...",
-       "views": 114
-      },
-      {
-       "judul": "Stop guessing why players leave your game. Real players rate it and l...",
-       "views": 90
-      },
-      {
        "judul": "282 hours played, 57 written replies. Real players tell you what to f...",
        "views": 66
       },
@@ -1013,11 +1009,19 @@
        "views": 65
       },
       {
-       "judul": "Red Hair King in Anime Genesis is INSANE 🔥 Out now on Roblox and free...",
-       "views": 61
+       "judul": "#ad 100 gifted subs mid-finals and the reaction says it all 😭🔥 League...",
+       "views": 0
       },
       {
-       "judul": "#ad 100 gifted subs mid-finals and the reaction says it all 😭🔥 League...",
+       "judul": "Stop guessing why players leave your game. Real players rate it and l...",
+       "views": 0
+      },
+      {
+       "judul": "One prompt. A whole village inside a snow globe. Built in Roblox with...",
+       "views": 0
+      },
+      {
+       "judul": "Red Hair King in Anime Genesis is INSANE 🔥 Out now on Roblox and free...",
        "views": 0
       }
      ]
@@ -1092,11 +1096,11 @@
     },
     "TT": {
      "total_video": 10,
-     "total_views": 1034,
+     "total_views": 1036,
      "video": [
       {
        "judul": "T BIRD movie streaming now 👀 #tbird #movie #film",
-       "views": 263
+       "views": 265
       },
       {
        "judul": "£11.40 and a 40-minute queue… worth it? 👀 @glambyflo #london #christm...",
