@@ -1,5 +1,5 @@
 {
- "updated": "31 Dec 2026, 06.35 WIB",
+ "updated": "31 Dec 2026, 07.52 WIB",
  "clippers": {
   "ROBIN": {
    "niche": "Podcast",
@@ -10,9 +10,13 @@
    },
    "platforms": {
     "YT": {
-     "total_video": 32,
+     "total_video": 33,
      "total_views": 1272,
      "video": [
+      {
+       "judul": "Mo Gawdat: AI Is the Ultimate Democracy",
+       "views": null
+      },
       {
        "judul": "Mo Gawdat: Dating Apps Want You Single",
        "views": null
@@ -883,9 +887,17 @@
    },
    "platforms": {
     "YT": {
-     "total_video": 17,
+     "total_video": 19,
      "total_views": 524,
      "video": [
+      {
+       "judul": "One egg, one guardian — run 😭🐉 Would you get it home?",
+       "views": null
+      },
+      {
+       "judul": "Your players already told you the fix. Read real written feedback before you ship: bloxg.com/clip",
+       "views": null
+      },
       {
        "judul": "#ad 100 gifted subs mid-finals and the reaction says it all 😭🔥 @coinbase #coinbase",
        "views": null
@@ -957,7 +969,7 @@
      ]
     },
     "TT": {
-     "total_video": 16,
+     "total_video": 17,
      "total_views": 3786,
      "video": [
       {
@@ -1023,6 +1035,10 @@
       {
        "judul": "Red Hair King in Anime Genesis is INSANE 🔥 Out now on Roblox and free...",
        "views": 61
+      },
+      {
+       "judul": "One egg, one guardian — run 😭🐉 Would you get it home? Game name: Drag...",
+       "views": 0
       }
      ]
     }
@@ -1100,12 +1116,12 @@
      "video": []
     },
     "TT": {
-     "total_video": 11,
-     "total_views": 1152,
+     "total_video": 12,
+     "total_views": 1157,
      "video": [
       {
        "judul": "T BIRD movie streaming now 👀 #tbird #movie #film",
-       "views": 295
+       "views": 297
       },
       {
        "judul": "£11.40 and a 40-minute queue… worth it? 👀 @glambyflo #london #christm...",
@@ -1134,6 +1150,10 @@
       {
        "judul": "POV your outfit finally clicks ✨ Inspoy #fashion #outfit #style",
        "views": 62
+      },
+      {
+       "judul": "T BIRD movie streaming now 👀 #tbird #movie #film",
+       "views": 3
       },
       {
        "judul": "Color & style analysis, then the try-on ✨ Inspoy #fashion #outfit #style",
