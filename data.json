@@ -1,5 +1,5 @@
 {
- "updated": "01 Jan 2027, 07.56 WIB",
+ "updated": "01 Jan 2027, 09.01 WIB",
  "clippers": {
   "ROBIN": {
    "niche": "Podcast",
@@ -891,9 +891,17 @@
    },
    "platforms": {
     "YT": {
-     "total_video": 19,
+     "total_video": 21,
      "total_views": 524,
      "video": [
+      {
+       "judul": "The guardian is already awake 😭🐉 Can you still get the egg home?",
+       "views": null
+      },
+      {
+       "judul": "Stop guessing what players want. Read real written feedback before your next update: bloxg.com/clip",
+       "views": null
+      },
       {
        "judul": "One egg, one guardian — run 😭🐉 Would you get it home?",
        "views": null
@@ -973,8 +981,8 @@
      ]
     },
     "TT": {
-     "total_video": 17,
-     "total_views": 3979,
+     "total_video": 19,
+     "total_views": 4013,
      "video": [
       {
        "judul": "3 MCU characters with unique movie tie-ins in Marvel Contest of Champ...",
@@ -1006,7 +1014,7 @@
       },
       {
        "judul": "One egg, one guardian — run 😭🐉 Would you get it home? Game name: Drag...",
-       "views": 184
+       "views": 198
       },
       {
        "judul": "@callofduty DMZ is back in Modern Warfare 4. Drop into Hajin, loot up...",
@@ -1034,7 +1042,7 @@
       },
       {
        "judul": "#ad 100 gifted subs mid-finals and the reaction says it all 😭🔥 League...",
-       "views": 71
+       "views": 72
       },
       {
        "judul": "Your game needs real players, not friends. Get honest ratings and wri...",
@@ -1043,6 +1051,14 @@
       {
        "judul": "Red Hair King in Anime Genesis is INSANE 🔥 Out now on Roblox and free...",
        "views": 61
+      },
+      {
+       "judul": "Stop guessing what players want. Read real written feedback before yo...",
+       "views": 13
+      },
+      {
+       "judul": "The guardian is already awake 😭🐉 Can you still get the egg home? Game...",
+       "views": 6
       }
      ]
     }
@@ -1120,8 +1136,8 @@
      "video": []
     },
     "TT": {
-     "total_video": 14,
-     "total_views": 1396,
+     "total_video": 15,
+     "total_views": 1419,
      "video": [
       {
        "judul": "T BIRD movie streaming now 👀 #tbird #movie #film",
@@ -1160,16 +1176,20 @@
        "views": 62
       },
       {
+       "judul": "Two box attacks back to back from Yousri El Anbri ⚽ #YousriElAnbri #V...",
+       "views": 31
+      },
+      {
        "judul": "T BIRD movie streaming now 👀 #tbird #movie #film",
        "views": 26
       },
       {
-       "judul": "Two box attacks back to back from Yousri El Anbri ⚽ #YousriElAnbri #V...",
-       "views": 9
+       "judul": "Color & style analysis, then the try-on ✨ Inspoy #fashion #outfit #style",
+       "views": 3
       },
       {
-       "judul": "Color & style analysis, then the try-on ✨ Inspoy #fashion #outfit #style",
-       "views": 2
+       "judul": "The try-on came from one chat ✨ Inspoy #fashion #outfit #style",
+       "views": 0
       },
       {
        "judul": "Wemby a loser?? The take that started it all @truth_hurts_show  #NBA ...",
