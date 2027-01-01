@@ -1,5 +1,5 @@
 {
- "updated": "01 Jan 2027, 20.54 WIB",
+ "updated": "01 Jan 2027, 21.48 WIB",
  "clippers": {
   "ROBIN": {
    "niche": "Podcast",
@@ -236,10 +236,10 @@
      "Science of Making It — studi MIT goal-setting tidak ada",
      "Nick Cannon on reaching his goals years ago | Aspire with Emma Grede",
      "No rewards. No applause. Keep working.",
+     "Aspire — Nick Cannon overhead $1M/bulan",
      "Mo Gawdat — brainwashed West superior",
      "WorldsFirst — botol wine dibawa pulang",
      "24-25 years old. Making 100-200 million revenue per year. After only two to thre",
-     "Aspire — Nick Cannon overhead $1M/bulan",
      "Hey Girls — Kevin Jonas air out grievances",
      "Other Side of Hard — Shawn Johnson East quit",
      "Hey Girls — bangun tengah malam buat segue",
@@ -300,6 +300,10 @@
       "views": 1
      },
      {
+      "judul": "Aspire — Nick Cannon overhead $1M/bulan",
+      "views": 1
+     },
+     {
       "judul": "Mo Gawdat — brainwashed West superior",
       "views": 1
      },
@@ -309,10 +313,6 @@
      },
      {
       "judul": "24-25 years old. Making 100-200 million revenue per year. After only two to thre",
-      "views": 0
-     },
-     {
-      "judul": "Aspire — Nick Cannon overhead $1M/bulan",
       "views": 0
      },
      {
@@ -729,7 +729,7 @@
     "reels": [
      {
       "judul": "This drop was INSANE 🔥 RESTRICTED b2b AZYR b2b BLK. live at Creamfields — full set on YouTube @itsrestricted_ @restricted.r #restricted #creamfields #azyr #blk #hardtechno",
-      "views": 136
+      "views": 137
      },
      {
       "judul": "Seelenfrieden by Benco\n#Benco #Seelenfrieden #MusicVibes #ExploreMusic",
@@ -745,7 +745,7 @@
      },
      {
       "judul": "Gimme That Shit Hard @davidguetta @sethhills #GimmeThatShitHard #DavidGuetta #SethHills #Seth #Hills #David #Guetta",
-      "views": 11
+      "views": 12
      },
      {
       "judul": "dash emzed - another hit Some connections hurt. And you keep going back anyway. @dashemzed #AnotherHit #DashEmzed #ToxicLove #ShipEdit #MovieEdit #PeopleWeMeetOnVacation #MusicVibes #ExploreMusic",
@@ -982,7 +982,7 @@
     },
     "TT": {
      "total_video": 19,
-     "total_views": 4145,
+     "total_views": 4154,
      "video": [
       {
        "judul": "3 MCU characters with unique movie tie-ins in Marvel Contest of Champ...",
@@ -1034,7 +1034,7 @@
       },
       {
        "judul": "The guardian is already awake 😭🐉 Can you still get the egg home? Game...",
-       "views": 94
+       "views": 103
       },
       {
        "judul": "Stop guessing why players leave your game. Real players rate it and l...",
@@ -1064,8 +1064,9 @@
     }
    },
    "ig": {
-    "count": 10,
+    "count": 11,
     "titles": [
+     "One egg, one guardian — run 😭🐉 Would you get it home?",
      "#ad 100 gifted subs mid-finals and the reaction says it all 😭🔥 League of Legends Mundo Dodgeball moment with @coinbase #coinbase #LeagueOfLegends #LoL #MundoDodgeball #partnership",
      "Steal the egg, outrun the guardian 😭🐉 Would you make it home?",
      "#ad Coinbase just dropped 100 gifted subs live and the reaction says it all 😭🔥 League of Legends Mundo Dodgeball finals moment. @coinbase #coinbase #LeagueOfLegends #LoL #MundoDodgeball #partnership",
@@ -1079,8 +1080,12 @@
     ],
     "reels": [
      {
+      "judul": "One egg, one guardian — run 😭🐉 Would you get it home?",
+      "views": 0
+     },
+     {
       "judul": "#ad 100 gifted subs mid-finals and the reaction says it all 😭🔥 League of Legends Mundo Dodgeball moment with @coinbase #coinbase #LeagueOfLegends #LoL #MundoDodgeball #partnership",
-      "views": 141
+      "views": 143
      },
      {
       "judul": "Steal the egg, outrun the guardian 😭🐉 Would you make it home?",
@@ -1096,7 +1101,7 @@
      },
      {
       "judul": "One prompt. A whole village inside a snow globe. Built in Roblox with Revix — try it at revix.tech",
-      "views": 0
+      "views": 1
      },
      {
       "judul": "Red Hair King in Anime Genesis is INSANE 🔥 Out now on Roblox and free to play!",
@@ -1137,11 +1142,11 @@
     },
     "TT": {
      "total_video": 15,
-     "total_views": 1570,
+     "total_views": 1571,
      "video": [
       {
        "judul": "T BIRD movie streaming now 👀 #tbird #movie #film",
-       "views": 342
+       "views": 343
       },
       {
        "judul": "£11.40 and a 40-minute queue… worth it? 👀 @glambyflo #london #christm...",
