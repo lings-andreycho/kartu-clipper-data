@@ -1,5 +1,5 @@
 {
- "updated": "02 Jan 2027, 06.32 WIB",
+ "updated": "02 Jan 2027, 07.53 WIB",
  "clippers": {
   "ROBIN": {
    "niche": "Podcast",
@@ -10,9 +10,13 @@
    },
    "platforms": {
     "YT": {
-     "total_video": 34,
+     "total_video": 35,
      "total_views": 1272,
      "video": [
+      {
+       "judul": "Meta Offered $50 Billion?! Download Wahda #Wahda",
+       "views": null
+      },
       {
        "judul": "\"Great Question. WRONG PERSON.\" — Zeddy Will",
        "views": null
@@ -891,9 +895,13 @@
    },
    "platforms": {
     "YT": {
-     "total_video": 21,
+     "total_video": 22,
      "total_views": 524,
      "video": [
+      {
+       "judul": "Your players left. Find out why #Shorts",
+       "views": null
+      },
       {
        "judul": "The guardian is already awake 😭🐉 Can you still get the egg home?",
        "views": null
@@ -982,7 +990,7 @@
     },
     "TT": {
      "total_video": 19,
-     "total_views": 4165,
+     "total_views": 4166,
      "video": [
       {
        "judul": "3 MCU characters with unique movie tie-ins in Marvel Contest of Champ...",
@@ -1058,14 +1066,16 @@
       },
       {
        "judul": "Stop guessing what players want. Read real written feedback before yo...",
-       "views": 59
+       "views": 60
       }
      ]
     }
    },
    "ig": {
-    "count": 11,
+    "count": 13,
     "titles": [
+     "Grab it before it wakes up 😭🐉 Would you make it home?",
+     "The guardian is already awake 😭🐉 Can you still get the egg home?",
      "One egg, one guardian — run 😭🐉 Would you get it home?",
      "#ad 100 gifted subs mid-finals and the reaction says it all 😭🔥 League of Legends Mundo Dodgeball moment with @coinbase #coinbase #LeagueOfLegends #LoL #MundoDodgeball #partnership",
      "Steal the egg, outrun the guardian 😭🐉 Would you make it home?",
@@ -1080,8 +1090,16 @@
     ],
     "reels": [
      {
-      "judul": "One egg, one guardian — run 😭🐉 Would you get it home?",
+      "judul": "Grab it before it wakes up 😭🐉 Would you make it home?",
       "views": 0
+     },
+     {
+      "judul": "The guardian is already awake 😭🐉 Can you still get the egg home?",
+      "views": 0
+     },
+     {
+      "judul": "One egg, one guardian — run 😭🐉 Would you get it home?",
+      "views": 1
      },
      {
       "judul": "#ad 100 gifted subs mid-finals and the reaction says it all 😭🔥 League of Legends Mundo Dodgeball moment with @coinbase #coinbase #LeagueOfLegends #LoL #MundoDodgeball #partnership",
@@ -1141,8 +1159,8 @@
      "video": []
     },
     "TT": {
-     "total_video": 15,
-     "total_views": 1584,
+     "total_video": 16,
+     "total_views": 1596,
      "video": [
       {
        "judul": "T BIRD movie streaming now 👀 #tbird #movie #film",
@@ -1166,7 +1184,7 @@
       },
       {
        "judul": "Two box attacks back to back from Yousri El Anbri ⚽ #YousriElAnbri #V...",
-       "views": 114
+       "views": 115
       },
       {
        "judul": "The timer hits 00:00 in the red room 👀 @austinmillz #austinmillz",
@@ -1191,6 +1209,10 @@
       {
        "judul": "T BIRD movie streaming now 👀 #tbird #movie #film",
        "views": 26
+      },
+      {
+       "judul": "Day 108, still going 👀 @austinmillz  #austinmillz",
+       "views": 11
       },
       {
        "judul": "Color & style analysis, then the try-on ✨ Inspoy #fashion #outfit #style",
@@ -1235,8 +1257,10 @@
     }
    },
    "ig": {
-    "count": 8,
+    "count": 10,
     "titles": [
+     "Pink or black?! One girl, two entrances — which look wins? Follow @milevskate for more luxury lifes…",
+     "Pink or black?! One girl, two entrances — which look wins? Follow @milevskate for more luxury lifes…",
      "Empty diary next week?! You're not losing deals in meetings — you're just not in enough meetings. C…",
      "9 people in 2 minutes?! Yusuf tries to film a hook while everyone stops Steve for a photo. @yusufni…",
      "A private 767?! Yusuf asks if they can film on it with Steve. @yusufnik8 @tiltedneedle #Business #P…",
@@ -1248,6 +1272,14 @@
     ],
     "reels": [
      {
+      "judul": "Pink or black?! One girl, two entrances — which look wins? Follow @milevskate for more luxury lifes…",
+      "views": 0
+     },
+     {
+      "judul": "Pink or black?! One girl, two entrances — which look wins? Follow @milevskate for more luxury lifes…",
+      "views": 0
+     },
+     {
       "judul": "Empty diary next week?! You're not losing deals in meetings — you're just not in enough meetings. C…",
       "views": 0
      },
@@ -1257,7 +1289,7 @@
      },
      {
       "judul": "A private 767?! Yusuf asks if they can film on it with Steve. @yusufnik8 @tiltedneedle #Business #P…",
-      "views": 212
+      "views": 213
      },
      {
       "judul": "Como 1907 isn't just a football club. It's a business ecosystem: fashion, tourism, collectibles and…",
